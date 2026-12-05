@@ -1,0 +1,3283 @@
+{
+  "schemaVersion": 1,
+  "id": "chemistry",
+  "name": "化学",
+  "versionCode": 20261205,
+  "versionName": "2026.12",
+  "updatedAt": "2026-12-05",
+  "terms": [
+    {
+      "term": "氢氧化钠",
+      "english": "Sodium hydroxide",
+      "aliases": [
+        "烧碱",
+        "火碱",
+        "苛性钠"
+      ],
+      "pinyin": "qing yang hua na",
+      "triggers": [
+        "qingyanghuana",
+        "qyhn",
+        "qingyhn",
+        "qingyanghn",
+        "shaojian",
+        "huojian",
+        "kexingna"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A2%E6%B0%A7%E5%8C%96%E9%92%A0"
+    },
+    {
+      "term": "碳酸氢钠",
+      "english": "Sodium bicarbonate",
+      "aliases": [
+        "小苏打"
+      ],
+      "pinyin": "tan suan qing na",
+      "triggers": [
+        "tansuanqingna",
+        "tsqn",
+        "tansqn",
+        "tansuanqn",
+        "xiaosuda"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A2%B3%E9%85%B8%E6%B0%A2%E9%92%A0"
+    },
+    {
+      "term": "柠檬酸",
+      "english": "Citric acid",
+      "aliases": [],
+      "pinyin": "ning meng suan",
+      "triggers": [
+        "ningmengsuan",
+        "nms",
+        "ningms",
+        "ningmengs"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%AA%B8%E6%AA%AC%E9%85%B8"
+    },
+    {
+      "term": "谷氨酸钠",
+      "english": "Monosodium glutamate",
+      "aliases": [
+        "味精"
+      ],
+      "pinyin": "gu an suan na",
+      "triggers": [
+        "guansuanna",
+        "gasn",
+        "guasn",
+        "guansn",
+        "weijing"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%91%B3%E7%B2%BE"
+    },
+    {
+      "term": "二氧化硅",
+      "english": "Silicon dioxide",
+      "aliases": [],
+      "pinyin": "er yang hua gui",
+      "triggers": [
+        "eryanghuagui",
+        "eyhg",
+        "eryhg",
+        "eryanghg"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%B0%A7%E5%8C%96%E7%A1%85"
+    },
+    {
+      "term": "硫酸",
+      "english": "Sulfuric acid",
+      "aliases": [],
+      "pinyin": "liu suan",
+      "triggers": [
+        "liusuan",
+        "ls",
+        "lius"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8"
+    },
+    {
+      "term": "磷酸",
+      "english": "Phosphoric acid",
+      "aliases": [],
+      "pinyin": "lin suan",
+      "triggers": [
+        "linsuan",
+        "ls",
+        "lins"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A3%B7%E9%85%B8"
+    },
+    {
+      "term": "盐酸",
+      "english": "Hydrochloric acid",
+      "aliases": [],
+      "pinyin": "yan suan",
+      "triggers": [
+        "yansuan",
+        "ys",
+        "yans"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%9B%90%E9%85%B8"
+    },
+    {
+      "term": "硫酸亚铁",
+      "english": "Ferrous sulfate",
+      "aliases": [],
+      "pinyin": "liu suan ya tie",
+      "triggers": [
+        "liusuanyatie",
+        "lsyt",
+        "liusyt",
+        "liusuanyt"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E4%BA%9A%E9%93%81"
+    },
+    {
+      "term": "葡萄糖",
+      "english": "Glucose",
+      "aliases": [],
+      "pinyin": "pu tao tang",
+      "triggers": [
+        "putaotang",
+        "ptt",
+        "putt",
+        "putaot"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%B3%96"
+    },
+    {
+      "term": "果糖",
+      "english": "Fructose",
+      "aliases": [],
+      "pinyin": "guo tang",
+      "triggers": [
+        "guotang",
+        "gt",
+        "guot"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%9E%9C%E7%B3%96"
+    },
+    {
+      "term": "蔗糖",
+      "english": "Sucrose",
+      "aliases": [],
+      "pinyin": "zhe tang",
+      "triggers": [
+        "zhetang",
+        "zt",
+        "zhet"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%94%97%E7%B3%96"
+    },
+    {
+      "term": "麦芽糖",
+      "english": "Maltose",
+      "aliases": [],
+      "pinyin": "mai ya tang",
+      "triggers": [
+        "maiyatang",
+        "myt",
+        "maiyt",
+        "maiyat"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%BA%A5%E8%8A%BD%E7%B3%96"
+    },
+    {
+      "term": "淀粉",
+      "english": "Starch",
+      "aliases": [],
+      "pinyin": "dian fen",
+      "triggers": [
+        "dianfen",
+        "df",
+        "dianf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B7%80%E7%B2%89"
+    },
+    {
+      "term": "明胶",
+      "english": "Gelatin",
+      "aliases": [],
+      "pinyin": "ming jiao",
+      "triggers": [
+        "mingjiao",
+        "mj",
+        "mingj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%98%8E%E8%86%A0"
+    },
+    {
+      "term": "琼脂",
+      "english": "Agar",
+      "aliases": [],
+      "pinyin": "qiong zhi",
+      "triggers": [
+        "qiongzhi",
+        "qz",
+        "qiongz"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B4%8B%E8%8F%9C"
+    },
+    {
+      "term": "聚乙烯醇",
+      "english": "Polyvinyl alcohol",
+      "aliases": [],
+      "pinyin": "ju yi xi chun",
+      "triggers": [
+        "juyixichun",
+        "jyxc",
+        "juyxc",
+        "juyixc"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B9%99%E7%83%AF%E9%86%87"
+    },
+    {
+      "term": "聚乙二醇",
+      "english": "Polyethylene glycol",
+      "aliases": [],
+      "pinyin": "ju yi er chun",
+      "triggers": [
+        "juyierchun",
+        "jyec",
+        "juyec",
+        "juyiec"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B9%99%E4%BA%8C%E9%86%87"
+    },
+    {
+      "term": "聚丙烯",
+      "english": "Polypropylene",
+      "aliases": [],
+      "pinyin": "ju bing xi",
+      "triggers": [
+        "jubingxi",
+        "jbx",
+        "jubx",
+        "jubingx"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B8%99%E7%83%AF"
+    },
+    {
+      "term": "聚乙烯",
+      "english": "Polyethylene",
+      "aliases": [],
+      "pinyin": "ju yi xi",
+      "triggers": [
+        "juyixi",
+        "jyx",
+        "juyx",
+        "juyix"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B9%99%E7%83%AF"
+    },
+    {
+      "term": "聚氯乙烯",
+      "english": "Polyvinyl chloride",
+      "aliases": [],
+      "pinyin": "ju lv yi xi",
+      "triggers": [
+        "julvyixi",
+        "jlyx",
+        "julyx",
+        "julvyx"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%81%9A%E6%B0%AF%E4%B9%99%E7%83%AF"
+    },
+    {
+      "term": "聚苯乙烯",
+      "english": "Polystyrene",
+      "aliases": [],
+      "pinyin": "ju ben yi xi",
+      "triggers": [
+        "jubenyixi",
+        "jbyx",
+        "jubyx",
+        "jubenyx"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%81%9A%E8%8B%AF%E4%B9%99%E7%83%AF"
+    },
+    {
+      "term": "山梨酸钾",
+      "english": "Potassium sorbate",
+      "aliases": [],
+      "pinyin": "shan li suan jia",
+      "triggers": [
+        "shanlisuanjia",
+        "slsj",
+        "shanlsj",
+        "shanlisj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E9%85%B8%E9%92%BE"
+    },
+    {
+      "term": "苯甲酸钠",
+      "english": "Sodium benzoate",
+      "aliases": [],
+      "pinyin": "ben jia suan na",
+      "triggers": [
+        "benjiasuanna",
+        "bjsn",
+        "benjsn",
+        "benjiasn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%8B%AF%E7%94%B2%E9%85%B8%E9%92%A0"
+    },
+    {
+      "term": "亚硝酸钠",
+      "english": "Sodium nitrite",
+      "aliases": [],
+      "pinyin": "ya xiao suan na",
+      "triggers": [
+        "yaxiaosuanna",
+        "yxsn",
+        "yaxsn",
+        "yaxiaosn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%A1%9D%E9%85%B8%E9%92%A0"
+    },
+    {
+      "term": "阿斯巴甜",
+      "english": "Aspartame",
+      "aliases": [],
+      "pinyin": "a si ba tian",
+      "triggers": [
+        "asibatian",
+        "asbt",
+        "asibt"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%AF%E5%B7%B4%E7%94%9C"
+    },
+    {
+      "term": "三氯蔗糖",
+      "english": "Sucralose",
+      "aliases": [],
+      "pinyin": "san lv zhe tang",
+      "triggers": [
+        "sanlvzhetang",
+        "slzt",
+        "sanlzt",
+        "sanlvzt"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%B0%AF%E8%94%97%E7%B3%96"
+    },
+    {
+      "term": "柠檬酸钠",
+      "english": "Sodium citrate",
+      "aliases": [],
+      "pinyin": "ning meng suan na",
+      "triggers": [
+        "ningmengsuanna",
+        "nmsn",
+        "ningmsn",
+        "ningmengsn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%9F%A0%E6%AA%AC%E9%85%B8%E4%B8%89%E9%92%A0"
+    },
+    {
+      "term": "葡萄糖酸内酯",
+      "english": "Gluconolactone",
+      "aliases": [],
+      "pinyin": "pu tao tang suan nei zhi",
+      "triggers": [
+        "putaotangsuanneizhi",
+        "pttsnz",
+        "puttsnz",
+        "putaotsnz"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%B3%96%E9%85%B8%E5%86%85%E9%85%AF"
+    },
+    {
+      "term": "焦亚硫酸钠",
+      "english": "Sodium metabisulfite",
+      "aliases": [],
+      "pinyin": "jiao ya liu suan na",
+      "triggers": [
+        "jiaoyaliusuanna",
+        "jylsn",
+        "jiaoylsn",
+        "jiaoyalsn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%84%A6%E4%BA%9A%E7%A1%AB%E9%85%B8%E9%92%A0"
+    },
+    {
+      "term": "单硬脂酸甘油酯",
+      "english": "Glyceryl monostearate",
+      "aliases": [],
+      "pinyin": "dan ying zhi suan gan you zhi",
+      "triggers": [
+        "dyzsgyz",
+        "danyzsgyz",
+        "danyingzsgyz"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%8D%95%E7%A1%AC%E8%84%82%E9%85%B8%E7%94%98%E6%B2%B9%E9%85%AF"
+    },
+    {
+      "term": "丙二醇",
+      "english": "Propylene glycol",
+      "aliases": [],
+      "pinyin": "bing er chun",
+      "triggers": [
+        "bingerchun",
+        "bec",
+        "bingec",
+        "bingerc"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B8%99%E4%BA%8C%E9%86%87"
+    },
+    {
+      "term": "乙二醇",
+      "english": "Ethylene glycol",
+      "aliases": [],
+      "pinyin": "yi er chun",
+      "triggers": [
+        "yierchun",
+        "yec",
+        "yiec",
+        "yierc"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E4%BA%8C%E9%86%87"
+    },
+    {
+      "term": "甘油",
+      "english": "Glycerol",
+      "aliases": [
+        "丙三醇"
+      ],
+      "pinyin": "gan you",
+      "triggers": [
+        "ganyou",
+        "gy",
+        "gany",
+        "bingsanchun"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%94%98%E6%B2%B9"
+    },
+    {
+      "term": "柠檬酸三钠",
+      "english": "Trisodium citrate",
+      "aliases": [],
+      "pinyin": "ning meng suan san na",
+      "triggers": [
+        "ningmengsuansanna",
+        "nmssn",
+        "ningmssn",
+        "ningmengssn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%9F%A0%E6%AA%AC%E9%85%B8%E4%B8%89%E9%92%A0"
+    },
+    {
+      "term": "氯化钠",
+      "english": "Sodium chloride",
+      "aliases": [
+        "食盐"
+      ],
+      "pinyin": "lv hua na",
+      "triggers": [
+        "lvhuana",
+        "lhn",
+        "lvhn",
+        "lvhuan",
+        "shiyan"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%92%A0"
+    },
+    {
+      "term": "碳酸钠",
+      "english": "Sodium carbonate",
+      "aliases": [],
+      "pinyin": "tan suan na",
+      "triggers": [
+        "tansuanna",
+        "tsn",
+        "tansn",
+        "tansuann"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A2%B3%E9%85%B8%E9%92%A0"
+    },
+    {
+      "term": "硝酸",
+      "english": "Nitric acid",
+      "aliases": [],
+      "pinyin": "xiao suan",
+      "triggers": [
+        "xiaosuan",
+        "xs",
+        "xiaos"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%9D%E9%85%B8"
+    },
+    {
+      "term": "氢氧化钾",
+      "english": "Potassium hydroxide",
+      "aliases": [],
+      "pinyin": "qing yang hua jia",
+      "triggers": [
+        "qingyanghuajia",
+        "qyhj",
+        "qingyhj",
+        "qingyanghj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A2%E6%B0%A7%E5%8C%96%E9%92%BE"
+    },
+    {
+      "term": "硫酸铜",
+      "english": "Copper(II) sulfate",
+      "aliases": [],
+      "pinyin": "liu suan tong",
+      "triggers": [
+        "liusuantong",
+        "lst",
+        "liust",
+        "liusuant"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E9%93%9C"
+    },
+    {
+      "term": "硫酸铵",
+      "english": "Ammonium sulfate",
+      "aliases": [],
+      "pinyin": "liu suan an",
+      "triggers": [
+        "liusuanan",
+        "lsa",
+        "liusa",
+        "liusuana"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E9%93%B5"
+    },
+    {
+      "term": "氯化钾",
+      "english": "Potassium chloride",
+      "aliases": [],
+      "pinyin": "lv hua jia",
+      "triggers": [
+        "lvhuajia",
+        "lhj",
+        "lvhj",
+        "lvhuaj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%92%BE"
+    },
+    {
+      "term": "硝酸银",
+      "english": "Silver nitrate",
+      "aliases": [],
+      "pinyin": "xiao suan yin",
+      "triggers": [
+        "xiaosuanyin",
+        "xsy",
+        "xiaosy",
+        "xiaosuany"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%9D%E9%85%B8%E9%93%B6"
+    },
+    {
+      "term": "氢氧化钙",
+      "english": "Calcium hydroxide",
+      "aliases": [
+        "熟石灰",
+        "消石灰"
+      ],
+      "pinyin": "qing yang hua gai",
+      "triggers": [
+        "qingyanghuagai",
+        "qyhg",
+        "qingyhg",
+        "qingyanghg",
+        "shushihui",
+        "xiaoshihui"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A2%E6%B0%A7%E5%8C%96%E9%92%99"
+    },
+    {
+      "term": "碳酸钙",
+      "english": "Calcium carbonate",
+      "aliases": [],
+      "pinyin": "tan suan gai",
+      "triggers": [
+        "tansuangai",
+        "tsg",
+        "tansg",
+        "tansuang"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A2%B3%E9%85%B8%E9%88%A3"
+    },
+    {
+      "term": "硫酸锌",
+      "english": "Zinc sulfate",
+      "aliases": [],
+      "pinyin": "liu suan xin",
+      "triggers": [
+        "liusuanxin",
+        "lsx",
+        "liusx",
+        "liusuanx"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E9%94%8C"
+    },
+    {
+      "term": "氯化镁",
+      "english": "Magnesium chloride",
+      "aliases": [],
+      "pinyin": "lv hua mei",
+      "triggers": [
+        "lvhuamei",
+        "lhm",
+        "lvhm",
+        "lvhuam"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%95%81"
+    },
+    {
+      "term": "氢氧化铝",
+      "english": "Aluminium hydroxide",
+      "aliases": [],
+      "pinyin": "qing yang hua lv",
+      "triggers": [
+        "qingyanghualv",
+        "qyhl",
+        "qingyhl",
+        "qingyanghl"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A2%E6%B0%A7%E5%8C%96%E9%93%9D"
+    },
+    {
+      "term": "碳酸氢铵",
+      "english": "Ammonium bicarbonate",
+      "aliases": [],
+      "pinyin": "tan suan qing an",
+      "triggers": [
+        "tansuanqingan",
+        "tsqa",
+        "tansqa",
+        "tansuanqa"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A2%B3%E9%85%B8%E6%B0%A2%E9%93%B5"
+    },
+    {
+      "term": "氯化铁",
+      "english": "Iron(III) chloride",
+      "aliases": [],
+      "pinyin": "lv hua tie",
+      "triggers": [
+        "lvhuatie",
+        "lht",
+        "lvht",
+        "lvhuat"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%93%81"
+    },
+    {
+      "term": "氯化钡",
+      "english": "Barium chloride",
+      "aliases": [],
+      "pinyin": "lv hua bei",
+      "triggers": [
+        "lvhuabei",
+        "lhb",
+        "lvhb",
+        "lvhuab"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%8B%87"
+    },
+    {
+      "term": "硝酸铅",
+      "english": "Lead(II) nitrate",
+      "aliases": [],
+      "pinyin": "xiao suan qian",
+      "triggers": [
+        "xiaosuanqian",
+        "xsq",
+        "xiaosq",
+        "xiaosuanq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%9D%E9%85%B8%E9%93%85"
+    },
+    {
+      "term": "氢氧化铁",
+      "english": "Iron(III) hydroxide",
+      "aliases": [],
+      "pinyin": "qing yang hua tie",
+      "triggers": [
+        "qingyanghuatie",
+        "qyht",
+        "qingyht",
+        "qingyanght"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A2%E6%B0%A7%E5%8C%96%E9%93%81"
+    },
+    {
+      "term": "氯化亚铁",
+      "english": "Ferrous chloride",
+      "aliases": [],
+      "pinyin": "lv hua ya tie",
+      "triggers": [
+        "lvhuayatie",
+        "lhyt",
+        "lvhyt",
+        "lvhuayt"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E4%BA%9A%E9%93%81"
+    },
+    {
+      "term": "硫酸镍",
+      "english": "Nickel(II) sulfate",
+      "aliases": [],
+      "pinyin": "liu suan nie",
+      "triggers": [
+        "liusuannie",
+        "lsn",
+        "liusn",
+        "liusuann"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E9%95%8D"
+    },
+    {
+      "term": "氯化镍",
+      "english": "Nickel(II) chloride",
+      "aliases": [],
+      "pinyin": "lv hua nie",
+      "triggers": [
+        "lvhuanie",
+        "lhn",
+        "lvhn",
+        "lvhuan"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%95%8D"
+    },
+    {
+      "term": "氢氧化镍",
+      "english": "Nickel(II) hydroxide",
+      "aliases": [],
+      "pinyin": "qing yang hua nie",
+      "triggers": [
+        "qingyanghuanie",
+        "qyhn",
+        "qingyhn",
+        "qingyanghn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A2%E6%B0%A7%E5%8C%96%E9%95%8D"
+    },
+    {
+      "term": "氯化铜",
+      "english": "Copper(II) chloride",
+      "aliases": [],
+      "pinyin": "lv hua tong",
+      "triggers": [
+        "lvhuatong",
+        "lht",
+        "lvht",
+        "lvhuat"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%93%9C"
+    },
+    {
+      "term": "硝酸铜",
+      "english": "Copper(II) nitrate",
+      "aliases": [],
+      "pinyin": "xiao suan tong",
+      "triggers": [
+        "xiaosuantong",
+        "xst",
+        "xiaost",
+        "xiaosuant"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%9D%E9%85%B8%E9%93%9C"
+    },
+    {
+      "term": "氢氧化铜",
+      "english": "Copper(II) hydroxide",
+      "aliases": [],
+      "pinyin": "qing yang hua tong",
+      "triggers": [
+        "qingyanghuatong",
+        "qyht",
+        "qingyht",
+        "qingyanght"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A2%E6%B0%A7%E5%8C%96%E9%93%9C"
+    },
+    {
+      "term": "氯化银",
+      "english": "Silver chloride",
+      "aliases": [],
+      "pinyin": "lv hua yin",
+      "triggers": [
+        "lvhuayin",
+        "lhy",
+        "lvhy",
+        "lvhuay"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%93%B6"
+    },
+    {
+      "term": "重铬酸钾",
+      "english": "Potassium dichromate",
+      "aliases": [],
+      "pinyin": "chong ge suan jia",
+      "triggers": [
+        "chonggesuanjia",
+        "cgsj",
+        "chonggsj",
+        "chonggesj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%87%8D%E9%93%AC%E9%85%B8%E9%92%BE"
+    },
+    {
+      "term": "硫代硫酸钠",
+      "english": "Sodium thiosulfate",
+      "aliases": [],
+      "pinyin": "liu dai liu suan na",
+      "triggers": [
+        "liudailiusuanna",
+        "ldlsn",
+        "liudlsn",
+        "liudailsn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E4%BB%A3%E7%A1%AB%E9%85%B8%E9%92%A0"
+    },
+    {
+      "term": "过氧化氢",
+      "english": "Hydrogen peroxide",
+      "aliases": [
+        "双氧水"
+      ],
+      "pinyin": "guo yang hua qing",
+      "triggers": [
+        "guoyanghuaqing",
+        "gyhq",
+        "guoyhq",
+        "guoyanghq",
+        "shuangyangshui"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%BF%87%E6%B0%A7%E5%8C%96%E6%B0%A2"
+    },
+    {
+      "term": "二氧化锰",
+      "english": "Manganese dioxide",
+      "aliases": [],
+      "pinyin": "er yang hua meng",
+      "triggers": [
+        "eryanghuameng",
+        "eyhm",
+        "eryhm",
+        "eryanghm"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%B0%A7%E5%8C%96%E9%94%B0"
+    },
+    {
+      "term": "四氧化三铁",
+      "english": "Iron(II,III) oxide",
+      "aliases": [],
+      "pinyin": "si yang hua san tie",
+      "triggers": [
+        "siyanghuasantie",
+        "syhst",
+        "siyhst",
+        "siyanghst"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E6%B0%A7%E5%8C%96%E4%B8%89%E9%93%81"
+    },
+    {
+      "term": "氯化亚锡",
+      "english": "Tin(II) chloride",
+      "aliases": [],
+      "pinyin": "lv hua ya xi",
+      "triggers": [
+        "lvhuayaxi",
+        "lhyx",
+        "lvhyx",
+        "lvhuayx"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E4%BA%9E%E9%8C%AB"
+    },
+    {
+      "term": "碳酸钡",
+      "english": "Barium carbonate",
+      "aliases": [],
+      "pinyin": "tan suan bei",
+      "triggers": [
+        "tansuanbei",
+        "tsb",
+        "tansb",
+        "tansuanb"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A2%B3%E9%85%B8%E9%92%A1"
+    },
+    {
+      "term": "硫酸钡",
+      "english": "Barium sulfate",
+      "aliases": [],
+      "pinyin": "liu suan bei",
+      "triggers": [
+        "liusuanbei",
+        "lsb",
+        "liusb",
+        "liusuanb"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E9%92%A1"
+    },
+    {
+      "term": "硫化钠",
+      "english": "Sodium sulfide",
+      "aliases": [],
+      "pinyin": "liu hua na",
+      "triggers": [
+        "liuhuana",
+        "lhn",
+        "liuhn",
+        "liuhuan"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E5%8C%96%E9%92%A0"
+    },
+    {
+      "term": "氧化铜",
+      "english": "Copper(II) oxide",
+      "aliases": [],
+      "pinyin": "yang hua tong",
+      "triggers": [
+        "yanghuatong",
+        "yht",
+        "yanght",
+        "yanghuat"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A7%E5%8C%96%E9%93%9C"
+    },
+    {
+      "term": "二氧化钛",
+      "english": "Titanium dioxide",
+      "aliases": [],
+      "pinyin": "er yang hua tai",
+      "triggers": [
+        "eryanghuatai",
+        "eyht",
+        "eryht",
+        "eryanght"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%B0%A7%E5%8C%96%E9%88%A6"
+    },
+    {
+      "term": "氢氧化镁",
+      "english": "Magnesium hydroxide",
+      "aliases": [],
+      "pinyin": "qing yang hua mei",
+      "triggers": [
+        "qingyanghuamei",
+        "qyhm",
+        "qingyhm",
+        "qingyanghm"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A2%E6%B0%A7%E5%8C%96%E9%95%81"
+    },
+    {
+      "term": "氢氧化亚铁",
+      "english": "Ferrous hydroxide",
+      "aliases": [],
+      "pinyin": "qing yang hua ya tie",
+      "triggers": [
+        "qingyanghuayatie",
+        "qyhyt",
+        "qingyhyt",
+        "qingyanghyt"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A2%E6%B0%A7%E5%8C%96%E4%BA%9A%E9%93%81"
+    },
+    {
+      "term": "硝酸铁",
+      "english": "Iron(III) nitrate",
+      "aliases": [],
+      "pinyin": "xiao suan tie",
+      "triggers": [
+        "xiaosuantie",
+        "xst",
+        "xiaost",
+        "xiaosuant"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%9D%E9%85%B8%E9%93%81"
+    },
+    {
+      "term": "硝酸锌",
+      "english": "Zinc nitrate",
+      "aliases": [],
+      "pinyin": "xiao suan xin",
+      "triggers": [
+        "xiaosuanxin",
+        "xsx",
+        "xiaosx",
+        "xiaosuanx"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%9D%E9%85%B8%E9%94%8C"
+    },
+    {
+      "term": "硝酸钡",
+      "english": "Barium nitrate",
+      "aliases": [],
+      "pinyin": "xiao suan bei",
+      "triggers": [
+        "xiaosuanbei",
+        "xsb",
+        "xiaosb",
+        "xiaosuanb"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%9D%E9%85%B8%E9%92%A1"
+    },
+    {
+      "term": "草酸钙",
+      "english": "Calcium oxalate",
+      "aliases": [],
+      "pinyin": "cao suan gai",
+      "triggers": [
+        "caosuangai",
+        "csg",
+        "caosg",
+        "caosuang"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%8D%89%E9%85%B8%E9%92%99"
+    },
+    {
+      "term": "草酸",
+      "english": "Oxalic acid",
+      "aliases": [],
+      "pinyin": "cao suan",
+      "triggers": [
+        "caosuan",
+        "cs",
+        "caos"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%8D%89%E9%85%B8"
+    },
+    {
+      "term": "磷酸二氢钾",
+      "english": "Potassium dihydrogen phosphate",
+      "aliases": [],
+      "pinyin": "lin suan er qing jia",
+      "triggers": [
+        "linsuanerqingjia",
+        "lseqj",
+        "linseqj",
+        "linsuaneqj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A3%B7%E9%85%B8%E4%BA%8C%E6%B0%AB%E9%89%80"
+    },
+    {
+      "term": "磷酸氢二钠",
+      "english": "Sodium dihydrogen phosphate",
+      "aliases": [],
+      "pinyin": "lin suan qing er na",
+      "triggers": [
+        "linsuanqingerna",
+        "lsqen",
+        "linsqen",
+        "linsuanqen"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A3%B7%E9%85%B8%E4%B8%80%E6%B0%A2%E9%92%A0"
+    },
+    {
+      "term": "尿素",
+      "english": "Urea",
+      "aliases": [],
+      "pinyin": "niao su",
+      "triggers": [
+        "niaosu",
+        "ns",
+        "niaos"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%B0%BF%E7%B4%A0"
+    },
+    {
+      "term": "硫酸钾",
+      "english": "Potassium sulfate",
+      "aliases": [],
+      "pinyin": "liu suan jia",
+      "triggers": [
+        "liusuanjia",
+        "lsj",
+        "liusj",
+        "liusuanj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E9%92%BE"
+    },
+    {
+      "term": "氯化钙",
+      "english": "Calcium chloride",
+      "aliases": [],
+      "pinyin": "lv hua gai",
+      "triggers": [
+        "lvhuagai",
+        "lhg",
+        "lvhg",
+        "lvhuag"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%88%A3"
+    },
+    {
+      "term": "硫酸镁",
+      "english": "Magnesium sulfate",
+      "aliases": [],
+      "pinyin": "liu suan mei",
+      "triggers": [
+        "liusuanmei",
+        "lsm",
+        "liusm",
+        "liusuanm"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E9%95%81"
+    },
+    {
+      "term": "磷酸二氢钠",
+      "english": "Monosodium phosphate",
+      "aliases": [],
+      "pinyin": "lin suan er qing na",
+      "triggers": [
+        "linsuanerqingna",
+        "lseqn",
+        "linseqn",
+        "linsuaneqn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A3%B7%E9%85%B8%E4%BA%8C%E6%B0%A2%E9%92%A0"
+    },
+    {
+      "term": "氯化锌",
+      "english": "Zinc chloride",
+      "aliases": [],
+      "pinyin": "lv hua xin",
+      "triggers": [
+        "lvhuaxin",
+        "lhx",
+        "lvhx",
+        "lvhuax"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%94%8C"
+    },
+    {
+      "term": "氯化铵",
+      "english": "Ammonium chloride",
+      "aliases": [],
+      "pinyin": "lv hua an",
+      "triggers": [
+        "lvhuaan",
+        "lha",
+        "lvha",
+        "lvhuaa"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%93%B5"
+    },
+    {
+      "term": "硫酸氢钠",
+      "english": "Sodium bisulfate",
+      "aliases": [],
+      "pinyin": "liu suan qing na",
+      "triggers": [
+        "liusuanqingna",
+        "lsqn",
+        "liusqn",
+        "liusuanqn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E6%B0%A2%E9%92%A0"
+    },
+    {
+      "term": "硫酸铁",
+      "english": "Ferric sulfate",
+      "aliases": [],
+      "pinyin": "liu suan tie",
+      "triggers": [
+        "liusuantie",
+        "lst",
+        "liust",
+        "liusuant"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E9%93%81"
+    },
+    {
+      "term": "硫酸铝",
+      "english": "Aluminum sulfate",
+      "aliases": [],
+      "pinyin": "liu suan lv",
+      "triggers": [
+        "liusuanlv",
+        "lsl",
+        "liusl",
+        "liusuanl"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E9%93%9D"
+    },
+    {
+      "term": "氯化铝",
+      "english": "Aluminium chloride",
+      "aliases": [],
+      "pinyin": "lv hua lv",
+      "triggers": [
+        "lvhualv",
+        "lhl",
+        "lvhl",
+        "lvhual"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E9%93%9D"
+    },
+    {
+      "term": "硫酸钙",
+      "english": "Calcium sulfate",
+      "aliases": [],
+      "pinyin": "liu suan gai",
+      "triggers": [
+        "liusuangai",
+        "lsg",
+        "liusg",
+        "liusuang"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E9%92%99"
+    },
+    {
+      "term": "氢氧化钡",
+      "english": "Barium hydroxide",
+      "aliases": [],
+      "pinyin": "qing yang hua bei",
+      "triggers": [
+        "qingyanghuabei",
+        "qyhb",
+        "qingyhb",
+        "qingyanghb"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A2%E6%B0%A7%E5%8C%96%E9%92%A1"
+    },
+    {
+      "term": "聚对苯二甲酸乙二醇酯",
+      "english": "Polyethylene terephthalate",
+      "aliases": [],
+      "pinyin": "ju dui ben er jia suan yi er chun zhi",
+      "triggers": [
+        "jdbejsyecz",
+        "judbejsyecz",
+        "juduibejsyecz"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%81%9A%E5%AF%B9%E8%8B%AF%E4%BA%8C%E7%94%B2%E9%85%B8%E4%B9%99%E4%BA%8C%E9%85%AF"
+    },
+    {
+      "term": "环氧树脂",
+      "english": "Epoxy",
+      "aliases": [],
+      "pinyin": "huan yang shu zhi",
+      "triggers": [
+        "huanyangshuzhi",
+        "hysz",
+        "huanysz",
+        "huanyangsz"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%8E%AF%E6%B0%A7%E6%A0%91%E8%84%82"
+    },
+    {
+      "term": "聚四氟乙烯",
+      "english": "Polytetrafluoroethylene",
+      "aliases": [],
+      "pinyin": "ju si fu yi xi",
+      "triggers": [
+        "jusifuyixi",
+        "jsfyx",
+        "jusfyx",
+        "jusifyx"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%81%9A%E5%9B%9B%E6%B0%9F%E4%B9%99%E7%83%AF"
+    },
+    {
+      "term": "乙醇",
+      "english": "Ethanol",
+      "aliases": [
+        "酒精"
+      ],
+      "pinyin": "yi chun",
+      "triggers": [
+        "yichun",
+        "yc",
+        "yic",
+        "jiujing"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E9%86%87"
+    },
+    {
+      "term": "丙酮",
+      "english": "Acetone",
+      "aliases": [],
+      "pinyin": "bing tong",
+      "triggers": [
+        "bingtong",
+        "bt",
+        "bingt"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B8%99%E9%85%AE"
+    },
+    {
+      "term": "苯",
+      "english": "Benzene",
+      "aliases": [],
+      "pinyin": "ben",
+      "triggers": [
+        "ben"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%8B%AF"
+    },
+    {
+      "term": "甲苯",
+      "english": "Toluene",
+      "aliases": [],
+      "pinyin": "jia ben",
+      "triggers": [
+        "jiaben",
+        "jb",
+        "jiab"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%94%B2%E8%8B%AF"
+    },
+    {
+      "term": "环己烷",
+      "english": "Cyclohexane",
+      "aliases": [],
+      "pinyin": "huan ji wan",
+      "triggers": [
+        "huanjiwan",
+        "hjw",
+        "huanjw",
+        "huanjiw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%8E%AF%E5%B7%B1%E7%83%B7"
+    },
+    {
+      "term": "正己烷",
+      "english": "Hexane",
+      "aliases": [],
+      "pinyin": "zheng ji wan",
+      "triggers": [
+        "zhengjiwan",
+        "zjw",
+        "zhengjw",
+        "zhengjiw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%B7%B1%E7%83%B7"
+    },
+    {
+      "term": "正庚烷",
+      "english": "Heptane",
+      "aliases": [],
+      "pinyin": "zheng geng wan",
+      "triggers": [
+        "zhenggengwan",
+        "zgw",
+        "zhenggw",
+        "zhenggengw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%BA%9A%E7%83%B7"
+    },
+    {
+      "term": "正十四烷",
+      "english": "Tetradecane",
+      "aliases": [],
+      "pinyin": "zheng shi si wan",
+      "triggers": [
+        "zhengshisiwan",
+        "zssw",
+        "zhengssw",
+        "zhengshisw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%8D%81%E5%9B%9B%E7%83%B7"
+    },
+    {
+      "term": "正二十烷",
+      "english": "Eicosane",
+      "aliases": [],
+      "pinyin": "zheng er shi wan",
+      "triggers": [
+        "zhengershiwan",
+        "zesw",
+        "zhengesw",
+        "zhengersw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%8D%81%E7%83%B7"
+    },
+    {
+      "term": "苯酚",
+      "english": "Phenol",
+      "aliases": [
+        "石炭酸"
+      ],
+      "pinyin": "ben fen",
+      "triggers": [
+        "benfen",
+        "bf",
+        "benf",
+        "shitansuan"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%8B%AF%E9%85%9A"
+    },
+    {
+      "term": "苯胺",
+      "english": "Aniline",
+      "aliases": [],
+      "pinyin": "ben an",
+      "triggers": [
+        "benan",
+        "ba",
+        "bena"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%8B%AF%E8%83%BA"
+    },
+    {
+      "term": "乙酸乙酯",
+      "english": "Ethyl acetate",
+      "aliases": [],
+      "pinyin": "yi suan yi zhi",
+      "triggers": [
+        "yisuanyizhi",
+        "ysyz",
+        "yisyz",
+        "yisuanyz"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E9%85%B8%E4%B9%99%E9%85%AF"
+    },
+    {
+      "term": "氯仿",
+      "english": "Chloroform",
+      "aliases": [
+        "三氯甲烷"
+      ],
+      "pinyin": "lv fang",
+      "triggers": [
+        "lvfang",
+        "lf",
+        "lvf",
+        "sanlujiawan"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E4%BB%BF"
+    },
+    {
+      "term": "四氯化碳",
+      "english": "Carbon tetrachloride",
+      "aliases": [],
+      "pinyin": "si lv hua tan",
+      "triggers": [
+        "silvhuatan",
+        "slht",
+        "silht",
+        "silvht"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E6%B0%AF%E5%8C%96%E7%A2%B3"
+    },
+    {
+      "term": "吡啶",
+      "english": "Pyridine",
+      "aliases": [],
+      "pinyin": "bi ding",
+      "triggers": [
+        "biding",
+        "bd",
+        "bid"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%90%A1%E5%95%B6"
+    },
+    {
+      "term": "呋喃",
+      "english": "Furan",
+      "aliases": [],
+      "pinyin": "fu nan",
+      "triggers": [
+        "funan",
+        "fn",
+        "fun"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%91%8B%E5%96%83"
+    },
+    {
+      "term": "对硝基苯酚",
+      "english": "4-Nitrophenol",
+      "aliases": [],
+      "pinyin": "dui xiao ji ben fen",
+      "triggers": [
+        "duixiaojibenfen",
+        "dxjbf",
+        "duixjbf",
+        "duixiaojbf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%AF%B9%E7%A1%9D%E5%9F%BA%E8%8B%AF%E9%85%9A"
+    },
+    {
+      "term": "间硝基苯酚",
+      "english": "o-Nitrophenol",
+      "aliases": [],
+      "pinyin": "jian xiao ji ben fen",
+      "triggers": [
+        "jianxiaojibenfen",
+        "jxjbf",
+        "jianxjbf",
+        "jianxiaojbf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/3-%E7%A1%9D%E5%9F%BA%E8%8B%AF%E9%85%9A"
+    },
+    {
+      "term": "邻硝基苯酚",
+      "english": "m-Nitrophenol",
+      "aliases": [],
+      "pinyin": "lin xiao ji ben fen",
+      "triggers": [
+        "linxiaojibenfen",
+        "lxjbf",
+        "linxjbf",
+        "linxiaojbf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/2-%E7%A1%9D%E5%9F%BA%E8%8B%AF%E9%85%9A"
+    },
+    {
+      "term": "对氯苯酚",
+      "english": "p-Chlorophenol",
+      "aliases": [],
+      "pinyin": "dui lv ben fen",
+      "triggers": [
+        "duilvbenfen",
+        "dlbf",
+        "duilbf",
+        "duilvbf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/4-%E6%B0%AF%E8%8B%AF%E9%85%9A"
+    },
+    {
+      "term": "间氯苯酚",
+      "english": "o-Chlorophenol",
+      "aliases": [],
+      "pinyin": "jian lv ben fen",
+      "triggers": [
+        "jianlvbenfen",
+        "jlbf",
+        "jianlbf",
+        "jianlvbf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/3-%E6%B0%AF%E8%8B%AF%E9%85%9A"
+    },
+    {
+      "term": "邻氯苯酚",
+      "english": "m-Chlorophenol",
+      "aliases": [],
+      "pinyin": "lin lv ben fen",
+      "triggers": [
+        "linlvbenfen",
+        "llbf",
+        "linlbf",
+        "linlvbf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/2-%E6%B0%AF%E8%8B%AF%E9%85%9A"
+    },
+    {
+      "term": "间甲氧基苯酚",
+      "english": "o-Methoxyphenol",
+      "aliases": [],
+      "pinyin": "jian jia yang ji ben fen",
+      "triggers": [
+        "jianjiayangjibenfen",
+        "jjyjbf",
+        "jianjyjbf",
+        "jianjiayjbf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/3-%E7%94%B2%E6%B0%A7%E5%9F%BA%E8%8B%AF%E9%85%9A"
+    },
+    {
+      "term": "邻甲氧基苯酚",
+      "english": "Guaiacol",
+      "aliases": [],
+      "pinyin": "lin jia yang ji ben fen",
+      "triggers": [
+        "linjiayangjibenfen",
+        "ljyjbf",
+        "linjyjbf",
+        "linjiayjbf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%84%88%E5%88%9B%E6%9C%A8%E9%85%9A"
+    },
+    {
+      "term": "对甲基苯胺",
+      "english": "p-Methylaniline",
+      "aliases": [],
+      "pinyin": "dui jia ji ben an",
+      "triggers": [
+        "duijiajibenan",
+        "djjba",
+        "duijjba",
+        "duijiajba"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/4-%E7%94%B2%E5%9F%BA%E8%8B%AF%E8%83%BA"
+    },
+    {
+      "term": "对硝基苯胺",
+      "english": "p-Nitroaniline",
+      "aliases": [],
+      "pinyin": "dui xiao ji ben an",
+      "triggers": [
+        "duixiaojibenan",
+        "dxjba",
+        "duixjba",
+        "duixiaojba"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/4-%E7%A1%9D%E5%9F%BA%E8%8B%AF%E8%83%BA"
+    },
+    {
+      "term": "间硝基苯胺",
+      "english": "3-Nitroaniline",
+      "aliases": [],
+      "pinyin": "jian xiao ji ben an",
+      "triggers": [
+        "jianxiaojibenan",
+        "jxjba",
+        "jianxjba",
+        "jianxiaojba"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%97%B4%E7%A1%9D%E5%9F%BA%E8%8B%AF%E8%83%BA"
+    },
+    {
+      "term": "邻硝基苯胺",
+      "english": "m-Nitroaniline",
+      "aliases": [],
+      "pinyin": "lin xiao ji ben an",
+      "triggers": [
+        "linxiaojibenan",
+        "lxjba",
+        "linxjba",
+        "linxiaojba"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%82%BB%E7%A1%9D%E5%9F%BA%E8%8B%AF%E8%83%BA"
+    },
+    {
+      "term": "对氯苯胺",
+      "english": "p-Chloroaniline",
+      "aliases": [],
+      "pinyin": "dui lv ben an",
+      "triggers": [
+        "duilvbenan",
+        "dlba",
+        "duilba",
+        "duilvba"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/4-%E6%B0%AF%E8%8B%AF%E8%83%BA"
+    },
+    {
+      "term": "对乙酰氨基酚",
+      "english": "Paracetamol",
+      "aliases": [
+        "扑热息痛"
+      ],
+      "pinyin": "dui yi xian an ji fen",
+      "triggers": [
+        "duiyixiananjifen",
+        "dyxajf",
+        "duiyxajf",
+        "duiyixajf",
+        "purexitong"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%AF%B9%E4%B9%99%E9%85%B0%E6%B0%A8%E5%9F%BA%E9%85%9A"
+    },
+    {
+      "term": "阿司匹林",
+      "english": "Aspirin",
+      "aliases": [
+        "乙酰水杨酸"
+      ],
+      "pinyin": "a si pi lin",
+      "triggers": [
+        "asipilin",
+        "aspl",
+        "asipl",
+        "yixianshuiyangsuan"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E9%85%B0%E6%B0%B4%E6%9D%A8%E9%85%B8"
+    },
+    {
+      "term": "布洛芬",
+      "english": "Ibuprofen",
+      "aliases": [],
+      "pinyin": "bu luo fen",
+      "triggers": [
+        "buluofen",
+        "blf",
+        "bulf",
+        "buluof"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%B8%83%E6%B4%9B%E8%8A%AC"
+    },
+    {
+      "term": "盐酸吗啡",
+      "english": "Morphine hydrochloride",
+      "aliases": [],
+      "pinyin": "yan suan ma fei",
+      "triggers": [
+        "yansuanmafei",
+        "ysmf",
+        "yansmf",
+        "yansuanmf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%9B%90%E9%85%B8%E5%90%97%E5%95%A1"
+    },
+    {
+      "term": "地西泮",
+      "english": "Diazepam",
+      "aliases": [],
+      "pinyin": "di xi pan",
+      "triggers": [
+        "dixipan",
+        "dxp",
+        "dixp",
+        "dixip"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E8%A5%BF%E6%B3%AE"
+    },
+    {
+      "term": "盐酸氯丙嗪",
+      "english": "Chlorpromazine",
+      "aliases": [],
+      "pinyin": "yan suan lv bing qin",
+      "triggers": [
+        "yansuanlvbingqin",
+        "yslbq",
+        "yanslbq",
+        "yansuanlbq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E4%B8%99%E5%97%AA"
+    },
+    {
+      "term": "盐酸异丙嗪",
+      "english": "Promethazine",
+      "aliases": [],
+      "pinyin": "yan suan yi bing qin",
+      "triggers": [
+        "yansuanyibingqin",
+        "ysybq",
+        "yansybq",
+        "yansuanybq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%95%B0%E4%B8%99%E5%97%AA"
+    },
+    {
+      "term": "盐酸帕罗西汀",
+      "english": "Paroxetine hydrochloride",
+      "aliases": [],
+      "pinyin": "yan suan pa luo xi ting",
+      "triggers": [
+        "yansuanpaluoxiting",
+        "ysplxt",
+        "yansplxt",
+        "yansuanplxt"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%B8%95%E7%BD%97%E8%A5%BF%E6%B1%80"
+    },
+    {
+      "term": "盐酸舍曲林",
+      "english": "Sertraline hydrochloride",
+      "aliases": [],
+      "pinyin": "yan suan she qu lin",
+      "triggers": [
+        "yansuanshequlin",
+        "yssql",
+        "yanssql",
+        "yansuansql"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%88%8D%E6%9B%B2%E6%9E%97"
+    },
+    {
+      "term": "二甲双胍",
+      "english": "Metformin",
+      "aliases": [],
+      "pinyin": "er jia shuang gua",
+      "triggers": [
+        "erjiashuanggua",
+        "ejsg",
+        "erjsg",
+        "erjiasg"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E7%94%B2%E5%8F%8C%E8%83%8D"
+    },
+    {
+      "term": "阿莫西林",
+      "english": "Amoxicillin",
+      "aliases": [],
+      "pinyin": "a mo xi lin",
+      "triggers": [
+        "amoxilin",
+        "amxl",
+        "amoxl"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8E%AB%E8%A5%BF%E6%9E%97"
+    },
+    {
+      "term": "头孢氨苄",
+      "english": "Cephalexin",
+      "aliases": [],
+      "pinyin": "tou bao an bian",
+      "triggers": [
+        "toubaoanbian",
+        "tbab",
+        "toubab",
+        "toubaoab"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%A0%AD%E5%AD%A2%E6%B0%A8%E8%8B%84"
+    },
+    {
+      "term": "阿奇霉素",
+      "english": "Azithromycin",
+      "aliases": [],
+      "pinyin": "a qi mei su",
+      "triggers": [
+        "aqimeisu",
+        "aqms",
+        "aqims"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%A5%87%E9%9C%89%E7%B4%A0"
+    },
+    {
+      "term": "奥美拉唑",
+      "english": "Omeprazole",
+      "aliases": [],
+      "pinyin": "ao mei la zuo",
+      "triggers": [
+        "aomeilazuo",
+        "amlz",
+        "aomlz",
+        "aomeilz"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E7%BE%8E%E6%8B%89%E5%94%91"
+    },
+    {
+      "term": "氯雷他定",
+      "english": "Loratadine",
+      "aliases": [],
+      "pinyin": "lv lei ta ding",
+      "triggers": [
+        "lvleitading",
+        "lltd",
+        "lvltd",
+        "lvleitd"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E9%9B%B7%E4%BB%96%E5%AE%9A"
+    },
+    {
+      "term": "华法林",
+      "english": "Warfarin",
+      "aliases": [],
+      "pinyin": "hua fa lin",
+      "triggers": [
+        "huafalin",
+        "hfl",
+        "huafl",
+        "huafal"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E6%B3%95%E6%9E%97"
+    },
+    {
+      "term": "辛伐他汀",
+      "english": "Simvastatin",
+      "aliases": [],
+      "pinyin": "xin fa ta ting",
+      "triggers": [
+        "xinfatating",
+        "xftt",
+        "xinftt",
+        "xinfatt"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BC%90%E4%BB%96%E6%B1%80"
+    },
+    {
+      "term": "格列齐特",
+      "english": "Gliclazide",
+      "aliases": [],
+      "pinyin": "ge lie qi te",
+      "triggers": [
+        "gelieqite",
+        "glqt",
+        "gelqt",
+        "gelieqt"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E5%88%97%E9%BD%90%E7%89%B9"
+    },
+    {
+      "term": "吲达帕胺",
+      "english": "Indapamide",
+      "aliases": [],
+      "pinyin": "yin da pa an",
+      "triggers": [
+        "yindapaan",
+        "ydpa",
+        "yindpa",
+        "yindapa"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%90%B2%E9%81%94%E5%B8%95%E8%83%BA"
+    },
+    {
+      "term": "缬沙坦",
+      "english": "Valsartan",
+      "aliases": [],
+      "pinyin": "xie sha tan",
+      "triggers": [
+        "xieshatan",
+        "xst",
+        "xiest",
+        "xieshat"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%BC%AC%E6%B2%99%E5%9D%A6"
+    },
+    {
+      "term": "美托洛尔",
+      "english": "Metoprolol",
+      "aliases": [],
+      "pinyin": "mei tuo luo er",
+      "triggers": [
+        "meituoluoer",
+        "mtle",
+        "meitle",
+        "meituole"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E6%89%98%E6%B4%9B%E5%B0%94"
+    },
+    {
+      "term": "地高辛",
+      "english": "Digoxin",
+      "aliases": [],
+      "pinyin": "di gao xin",
+      "triggers": [
+        "digaoxin",
+        "dgx",
+        "digx",
+        "digaox"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E9%AB%98%E8%BE%9B"
+    },
+    {
+      "term": "阿托伐他汀",
+      "english": "Atorvastatin",
+      "aliases": [],
+      "pinyin": "a tuo fa ta ting",
+      "triggers": [
+        "atuofatating",
+        "atftt",
+        "atuoftt"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%89%98%E4%BC%90%E4%BB%96%E6%B1%80"
+    },
+    {
+      "term": "维生素C",
+      "english": "Vitamin C",
+      "aliases": [
+        "抗坏血酸"
+      ],
+      "pinyin": "wei sheng su c",
+      "triggers": [
+        "weishengsuc",
+        "wssc",
+        "weissc",
+        "weishengsc",
+        "kanghuaixuesuan",
+        "khxs"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E7%94%9F%E7%B4%A0C"
+    },
+    {
+      "term": "维生素E",
+      "english": "Vitamin E",
+      "aliases": [],
+      "pinyin": "wei sheng su e",
+      "triggers": [
+        "weishengsue",
+        "wsse",
+        "weisse",
+        "weishengse"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E7%94%9F%E7%B4%A0E"
+    },
+    {
+      "term": "维生素A",
+      "english": "Retinol",
+      "aliases": [],
+      "pinyin": "wei sheng su a",
+      "triggers": [
+        "weishengsua",
+        "wssa",
+        "weissa",
+        "weishengsa"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E7%94%9F%E7%B4%A0A"
+    },
+    {
+      "term": "乙酸",
+      "english": "Acetic acid",
+      "aliases": [
+        "醋酸"
+      ],
+      "pinyin": "yi suan",
+      "triggers": [
+        "yisuan",
+        "ys",
+        "yis",
+        "cusuan"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E9%85%B8"
+    },
+    {
+      "term": "碘化钾",
+      "english": "Potassium iodide",
+      "aliases": [],
+      "pinyin": "dian hua jia",
+      "triggers": [
+        "dianhuajia",
+        "dhj",
+        "dianhj",
+        "dianhuaj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A2%98%E5%8C%96%E9%92%BE"
+    },
+    {
+      "term": "溴化钾",
+      "english": "Potassium bromide",
+      "aliases": [],
+      "pinyin": "xiu hua jia",
+      "triggers": [
+        "xiuhuajia",
+        "xhj",
+        "xiuhj",
+        "xiuhuaj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%BA%B4%E5%8C%96%E9%92%BE"
+    },
+    {
+      "term": "钼酸铵",
+      "english": "Ammonium molybdate",
+      "aliases": [],
+      "pinyin": "mu suan an",
+      "triggers": [
+        "musuanan",
+        "msa",
+        "musa",
+        "musuana"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%92%BC%E9%85%B8%E9%93%B5"
+    },
+    {
+      "term": "二苯胺",
+      "english": "Diphenylamine",
+      "aliases": [],
+      "pinyin": "er ben an",
+      "triggers": [
+        "erbenan",
+        "eba",
+        "erba",
+        "erbena"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E8%8B%AF%E8%83%BA"
+    },
+    {
+      "term": "邻苯二甲酸氢钾",
+      "english": "Potassium hydrogen phthalate",
+      "aliases": [],
+      "pinyin": "lin ben er jia suan qing jia",
+      "triggers": [
+        "lbejsqj",
+        "linbejsqj",
+        "linbenejsqj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%82%BB%E8%8B%AF%E4%BA%8C%E7%94%B2%E9%85%B8%E6%B0%A2%E9%92%BE"
+    },
+    {
+      "term": "硫氰酸钾",
+      "english": "Potassium thiocyanate",
+      "aliases": [],
+      "pinyin": "liu qing suan jia",
+      "triggers": [
+        "liuqingsuanjia",
+        "lqsj",
+        "liuqsj",
+        "liuqingsj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E6%B0%B0%E9%85%B8%E9%92%BE"
+    },
+    {
+      "term": "碳酸钾",
+      "english": "Potassium carbonate",
+      "aliases": [],
+      "pinyin": "tan suan jia",
+      "triggers": [
+        "tansuanjia",
+        "tsj",
+        "tansj",
+        "tansuanj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A2%B3%E9%85%B8%E9%92%BE"
+    },
+    {
+      "term": "硼酸",
+      "english": "Boric acid",
+      "aliases": [],
+      "pinyin": "peng suan",
+      "triggers": [
+        "pengsuan",
+        "ps",
+        "pengs"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%BC%E9%85%B8"
+    },
+    {
+      "term": "氨水",
+      "english": "Ammonia solution",
+      "aliases": [],
+      "pinyin": "an shui",
+      "triggers": [
+        "anshui",
+        "as",
+        "ans"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A8%E6%B0%B4"
+    },
+    {
+      "term": "利多卡因",
+      "english": "Lidocaine",
+      "aliases": [],
+      "pinyin": "li duo qia yin",
+      "triggers": [
+        "liduoqiayin",
+        "ldqy",
+        "lidqy",
+        "liduoqy"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%88%A9%E5%A4%9A%E5%8D%A1%E5%9B%A0"
+    },
+    {
+      "term": "普鲁卡因",
+      "english": "Procaine",
+      "aliases": [],
+      "pinyin": "pu lu qia yin",
+      "triggers": [
+        "puluqiayin",
+        "plqy",
+        "pulqy",
+        "puluqy"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%B2%81%E5%8D%A1%E5%9B%A0"
+    },
+    {
+      "term": "丁卡因",
+      "english": "Tetracaine",
+      "aliases": [],
+      "pinyin": "ding qia yin",
+      "triggers": [
+        "dingqiayin",
+        "dqy",
+        "dingqy",
+        "dingqiay"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B8%81%E5%8D%A1%E5%9B%A0"
+    },
+    {
+      "term": "苯海拉明",
+      "english": "Diphenhydramine",
+      "aliases": [],
+      "pinyin": "ben hai la ming",
+      "triggers": [
+        "benhailaming",
+        "bhlm",
+        "benhlm",
+        "benhailm"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%8B%AF%E6%B5%B7%E6%8B%89%E6%98%8E"
+    },
+    {
+      "term": "曲马多",
+      "english": "Tramadol",
+      "aliases": [],
+      "pinyin": "qu ma duo",
+      "triggers": [
+        "qumaduo",
+        "qmd",
+        "qumd",
+        "qumad"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%9B%B2%E9%A9%AC%E5%A4%9A"
+    },
+    {
+      "term": "美沙酮",
+      "english": "Methadone",
+      "aliases": [],
+      "pinyin": "mei sha tong",
+      "triggers": [
+        "meishatong",
+        "mst",
+        "meist",
+        "meishat"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E6%B2%99%E9%85%AE"
+    },
+    {
+      "term": "哌替啶",
+      "english": "Pethidine",
+      "aliases": [],
+      "pinyin": "pai ti ding",
+      "triggers": [
+        "paitiding",
+        "ptd",
+        "paitd",
+        "paitid"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%93%8C%E6%9B%BF%E5%95%B6"
+    },
+    {
+      "term": "阿米替林",
+      "english": "Amitriptyline",
+      "aliases": [],
+      "pinyin": "a mi ti lin",
+      "triggers": [
+        "amitilin",
+        "amtl",
+        "amitl"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%98%BF%E7%B1%B3%E6%9B%BF%E6%9E%97"
+    },
+    {
+      "term": "氟西汀",
+      "english": "Fluoxetine",
+      "aliases": [],
+      "pinyin": "fu xi ting",
+      "triggers": [
+        "fuxiting",
+        "fxt",
+        "fuxt",
+        "fuxit"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%9F%E8%A5%BF%E6%B1%80"
+    },
+    {
+      "term": "文拉法辛",
+      "english": "Venlafaxine",
+      "aliases": [],
+      "pinyin": "wen la fa xin",
+      "triggers": [
+        "wenlafaxin",
+        "wlfx",
+        "wenlfx",
+        "wenlafx"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%96%87%E6%8B%89%E6%B3%95%E8%BE%9B"
+    },
+    {
+      "term": "度洛西汀",
+      "english": "Duloxetine",
+      "aliases": [],
+      "pinyin": "du luo xi ting",
+      "triggers": [
+        "duluoxiting",
+        "dlxt",
+        "dulxt",
+        "duluoxt"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%BA%A6%E6%B4%9B%E8%A5%BF%E6%B1%80"
+    },
+    {
+      "term": "阿托品",
+      "english": "Atropine",
+      "aliases": [],
+      "pinyin": "a tuo pin",
+      "triggers": [
+        "atuopin",
+        "atp",
+        "atuop"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%89%98%E5%93%81"
+    },
+    {
+      "term": "多巴胺",
+      "english": "Dopamine",
+      "aliases": [],
+      "pinyin": "duo ba an",
+      "triggers": [
+        "duobaan",
+        "dba",
+        "duoba",
+        "duobaa"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%B7%B4%E8%83%BA"
+    },
+    {
+      "term": "麻黄碱",
+      "english": "Ephedrine",
+      "aliases": [],
+      "pinyin": "ma huang jian",
+      "triggers": [
+        "mahuangjian",
+        "mhj",
+        "mahj",
+        "mahuangj"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%BA%BB%E9%BB%83%E9%B9%BC"
+    },
+    {
+      "term": "硫胺素",
+      "english": "Thiamine",
+      "aliases": [],
+      "pinyin": "liu an su",
+      "triggers": [
+        "liuansu",
+        "las",
+        "liuas",
+        "liuans"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E8%83%BA%E7%B4%A0"
+    },
+    {
+      "term": "核黄素",
+      "english": "Riboflavin",
+      "aliases": [],
+      "pinyin": "he huang su",
+      "triggers": [
+        "hehuangsu",
+        "hhs",
+        "hehs",
+        "hehuangs"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E9%BB%84%E7%B4%A0"
+    },
+    {
+      "term": "乙二胺四乙酸",
+      "english": "Ethylenediaminetetraacetic acid",
+      "aliases": [
+        "EDTA"
+      ],
+      "pinyin": "yi er an si yi suan",
+      "triggers": [
+        "yieransiyisuan",
+        "yeasys",
+        "yieasys",
+        "yierasys",
+        "edta"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E4%BA%8C%E8%83%BA%E5%9B%9B%E4%B9%99%E9%85%B8"
+    },
+    {
+      "term": "辛烷",
+      "english": "Octane",
+      "aliases": [],
+      "pinyin": "xin wan",
+      "triggers": [
+        "xinwan",
+        "xw",
+        "xinw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E7%83%B7"
+    },
+    {
+      "term": "癸烷",
+      "english": "Decane",
+      "aliases": [],
+      "pinyin": "gui wan",
+      "triggers": [
+        "guiwan",
+        "gw",
+        "guiw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%99%B8%E7%83%B7"
+    },
+    {
+      "term": "十二烷",
+      "english": "Dodecane",
+      "aliases": [],
+      "pinyin": "shi er wan",
+      "triggers": [
+        "shierwan",
+        "sew",
+        "shiew",
+        "shierw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%8D%81%E4%BA%8C%E7%83%B7"
+    },
+    {
+      "term": "十六烷",
+      "english": "Hexadecane",
+      "aliases": [],
+      "pinyin": "shi liu wan",
+      "triggers": [
+        "shiliuwan",
+        "slw",
+        "shilw",
+        "shiliuw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%8D%81%E5%85%AD%E7%83%B7"
+    },
+    {
+      "term": "对甲酚",
+      "english": "p-Cresol",
+      "aliases": [],
+      "pinyin": "dui jia fen",
+      "triggers": [
+        "duijiafen",
+        "djf",
+        "duijf",
+        "duijiaf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%AF%B9%E7%94%B2%E9%85%9A"
+    },
+    {
+      "term": "间甲酚",
+      "english": "m-Cresol",
+      "aliases": [],
+      "pinyin": "jian jia fen",
+      "triggers": [
+        "jianjiafen",
+        "jjf",
+        "jianjf",
+        "jianjiaf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%97%B4%E7%94%B2%E9%85%9A"
+    },
+    {
+      "term": "邻甲酚",
+      "english": "o-Cresol",
+      "aliases": [],
+      "pinyin": "lin jia fen",
+      "triggers": [
+        "linjiafen",
+        "ljf",
+        "linjf",
+        "linjiaf"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%82%BB%E7%94%B2%E9%85%9A"
+    },
+    {
+      "term": "碘",
+      "english": "Iodine",
+      "aliases": [],
+      "pinyin": "dian",
+      "triggers": [
+        "dian"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A2%98"
+    },
+    {
+      "term": "溴",
+      "english": "Bromine",
+      "aliases": [],
+      "pinyin": "xiu",
+      "triggers": [
+        "xiu"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%BA%B4"
+    },
+    {
+      "term": "硫",
+      "english": "Sulfur",
+      "aliases": [],
+      "pinyin": "liu",
+      "triggers": [
+        "liu"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB"
+    },
+    {
+      "term": "石墨",
+      "english": "Graphite",
+      "aliases": [],
+      "pinyin": "shi mo",
+      "triggers": [
+        "shimo",
+        "sm",
+        "shim"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%A2%A8"
+    },
+    {
+      "term": "金刚石",
+      "english": "Diamond",
+      "aliases": [],
+      "pinyin": "jin gang shi",
+      "triggers": [
+        "jingangshi",
+        "jgs",
+        "jings",
+        "jingangs"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%92%BB%E7%9F%B3"
+    },
+    {
+      "term": "硫酸氢铵",
+      "english": "Ammonium bisulfate",
+      "aliases": [],
+      "pinyin": "liu suan qing an",
+      "triggers": [
+        "liusuanqingan",
+        "lsqa",
+        "liusqa",
+        "liusuanqa"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E6%B0%A2%E9%93%B5"
+    },
+    {
+      "term": "焦磷酸钠",
+      "english": "Tetrasodium pyrophosphate",
+      "aliases": [],
+      "pinyin": "jiao lin suan na",
+      "triggers": [
+        "jiaolinsuanna",
+        "jlsn",
+        "jiaolsn",
+        "jiaolinsn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%84%A6%E7%A3%B7%E9%85%B8%E9%92%A0"
+    },
+    {
+      "term": "硅酸钠",
+      "english": "Sodium metasilicate",
+      "aliases": [],
+      "pinyin": "gui suan na",
+      "triggers": [
+        "guisuanna",
+        "gsn",
+        "guisn",
+        "guisuann"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%85%E9%85%B8%E9%88%89"
+    },
+    {
+      "term": "亚硫酸钠",
+      "english": "Sodium sulfite",
+      "aliases": [],
+      "pinyin": "ya liu suan na",
+      "triggers": [
+        "yaliusuanna",
+        "ylsn",
+        "yalsn",
+        "yaliusn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%A1%AB%E9%85%B8%E9%92%A0"
+    },
+    {
+      "term": "甲醇",
+      "english": "Methanol",
+      "aliases": [],
+      "pinyin": "jia chun",
+      "triggers": [
+        "jiachun",
+        "jc",
+        "jiac"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%94%B2%E9%86%87"
+    },
+    {
+      "term": "甲醛",
+      "english": "Formaldehyde",
+      "aliases": [],
+      "pinyin": "jia quan",
+      "triggers": [
+        "jiaquan",
+        "jq",
+        "jiaq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%94%B2%E9%86%9B"
+    },
+    {
+      "term": "乙醛",
+      "english": "Acetaldehyde",
+      "aliases": [],
+      "pinyin": "yi quan",
+      "triggers": [
+        "yiquan",
+        "yq",
+        "yiq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E9%86%9B"
+    },
+    {
+      "term": "甲酸",
+      "english": "Formic acid",
+      "aliases": [],
+      "pinyin": "jia suan",
+      "triggers": [
+        "jiasuan",
+        "js",
+        "jias"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%94%B2%E9%85%B8"
+    },
+    {
+      "term": "氨",
+      "english": "Ammonia",
+      "aliases": [],
+      "pinyin": "an",
+      "triggers": [
+        "an"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A8"
+    },
+    {
+      "term": "二氧化碳",
+      "english": "Carbon dioxide",
+      "aliases": [],
+      "pinyin": "er yang hua tan",
+      "triggers": [
+        "eryanghuatan",
+        "eyht",
+        "eryht",
+        "eryanght"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%B0%A7%E5%8C%96%E7%A2%B3"
+    },
+    {
+      "term": "一氧化碳",
+      "english": "Carbon monoxide",
+      "aliases": [],
+      "pinyin": "yi yang hua tan",
+      "triggers": [
+        "yiyanghuatan",
+        "yyht",
+        "yiyht",
+        "yiyanght"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B8%80%E6%B0%A7%E5%8C%96%E7%A2%B3"
+    },
+    {
+      "term": "甲烷",
+      "english": "Methane",
+      "aliases": [],
+      "pinyin": "jia wan",
+      "triggers": [
+        "jiawan",
+        "jw",
+        "jiaw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%94%B2%E7%83%B7"
+    },
+    {
+      "term": "乙烷",
+      "english": "Ethane",
+      "aliases": [],
+      "pinyin": "yi wan",
+      "triggers": [
+        "yiwan",
+        "yw",
+        "yiw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E7%83%B7"
+    },
+    {
+      "term": "丙烷",
+      "english": "Propane",
+      "aliases": [],
+      "pinyin": "bing wan",
+      "triggers": [
+        "bingwan",
+        "bw",
+        "bingw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B8%99%E7%83%B7"
+    },
+    {
+      "term": "乙烯",
+      "english": "Ethylene",
+      "aliases": [],
+      "pinyin": "yi xi",
+      "triggers": [
+        "yixi",
+        "yx",
+        "yix"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E7%83%AF"
+    },
+    {
+      "term": "丙烯",
+      "english": "Propylene",
+      "aliases": [],
+      "pinyin": "bing xi",
+      "triggers": [
+        "bingxi",
+        "bx",
+        "bingx"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B8%99%E7%83%AF"
+    },
+    {
+      "term": "乙炔",
+      "english": "Acetylene",
+      "aliases": [],
+      "pinyin": "yi que",
+      "triggers": [
+        "yique",
+        "yq",
+        "yiq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E7%82%94"
+    },
+    {
+      "term": "氢气",
+      "english": "Hydrogen",
+      "aliases": [],
+      "pinyin": "qing qi",
+      "triggers": [
+        "qingqi",
+        "qq",
+        "qingq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AB%E6%B0%A3"
+    },
+    {
+      "term": "氧气",
+      "english": "Oxygen",
+      "aliases": [],
+      "pinyin": "yang qi",
+      "triggers": [
+        "yangqi",
+        "yq",
+        "yangq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%A7%E6%B0%94"
+    },
+    {
+      "term": "氮气",
+      "english": "Nitrogen",
+      "aliases": [],
+      "pinyin": "dan qi",
+      "triggers": [
+        "danqi",
+        "dq",
+        "danq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AE%E6%B0%A3"
+    },
+    {
+      "term": "氯气",
+      "english": "Dichlorine",
+      "aliases": [],
+      "pinyin": "lv qi",
+      "triggers": [
+        "lvqi",
+        "lq",
+        "lvq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E6%B0%94"
+    },
+    {
+      "term": "氯化氢",
+      "english": "Hydrogen chloride",
+      "aliases": [],
+      "pinyin": "lv hua qing",
+      "triggers": [
+        "lvhuaqing",
+        "lhq",
+        "lvhq",
+        "lvhuaq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E5%8C%96%E6%B0%A2"
+    },
+    {
+      "term": "硫化氢",
+      "english": "Hydrogen sulfide",
+      "aliases": [],
+      "pinyin": "liu hua qing",
+      "triggers": [
+        "liuhuaqing",
+        "lhq",
+        "liuhq",
+        "liuhuaq"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E5%8C%96%E6%B0%AB"
+    },
+    {
+      "term": "二氧化硫",
+      "english": "Sulfur dioxide",
+      "aliases": [],
+      "pinyin": "er yang hua liu",
+      "triggers": [
+        "eryanghualiu",
+        "eyhl",
+        "eryhl",
+        "eryanghl"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%B0%A7%E5%8C%96%E7%A1%AB"
+    },
+    {
+      "term": "三氧化硫",
+      "english": "Sulfur trioxide",
+      "aliases": [],
+      "pinyin": "san yang hua liu",
+      "triggers": [
+        "sanyanghualiu",
+        "syhl",
+        "sanyhl",
+        "sanyanghl"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%B0%A7%E5%8C%96%E7%A1%AB"
+    },
+    {
+      "term": "亚硫酸",
+      "english": "Sulfurous acid",
+      "aliases": [],
+      "pinyin": "ya liu suan",
+      "triggers": [
+        "yaliusuan",
+        "yls",
+        "yals",
+        "yalius"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%A1%AB%E9%85%B8"
+    },
+    {
+      "term": "硫酸钠",
+      "english": "Sodium sulfate",
+      "aliases": [],
+      "pinyin": "liu suan na",
+      "triggers": [
+        "liusuanna",
+        "lsn",
+        "liusn",
+        "liusuann"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%85%B8%E9%92%A0"
+    },
+    {
+      "term": "硝酸钠",
+      "english": "Sodium nitrate",
+      "aliases": [],
+      "pinyin": "xiao suan na",
+      "triggers": [
+        "xiaosuanna",
+        "xsn",
+        "xiaosn",
+        "xiaosuann"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%9D%E9%85%B8%E9%88%89"
+    },
+    {
+      "term": "乙醚",
+      "english": "Diethyl ether",
+      "aliases": [],
+      "pinyin": "yi mi",
+      "triggers": [
+        "yimi",
+        "ym",
+        "yim"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E9%86%9A"
+    },
+    {
+      "term": "二甲苯",
+      "english": "Xylene",
+      "aliases": [],
+      "pinyin": "er jia ben",
+      "triggers": [
+        "erjiaben",
+        "ejb",
+        "erjb",
+        "erjiab"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E7%94%B2%E8%8B%AF"
+    },
+    {
+      "term": "四氢呋喃",
+      "english": "Tetrahydrofuran",
+      "aliases": [],
+      "pinyin": "si qing fu nan",
+      "triggers": [
+        "siqingfunan",
+        "sqfn",
+        "siqfn",
+        "siqingfn"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E6%B0%A2%E5%91%8B%E5%96%83"
+    },
+    {
+      "term": "乙腈",
+      "english": "Acetonitrile",
+      "aliases": [],
+      "pinyin": "yi jing",
+      "triggers": [
+        "yijing",
+        "yj",
+        "yij"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%99%E8%85%88"
+    },
+    {
+      "term": "苯乙烯",
+      "english": "Styrene",
+      "aliases": [],
+      "pinyin": "ben yi xi",
+      "triggers": [
+        "benyixi",
+        "byx",
+        "benyx",
+        "benyix"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%8B%AF%E4%B9%99%E7%83%AF"
+    },
+    {
+      "term": "氯乙烯",
+      "english": "Vinyl chloride",
+      "aliases": [],
+      "pinyin": "lv yi xi",
+      "triggers": [
+        "lvyixi",
+        "lyx",
+        "lvyx",
+        "lvyix"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E4%B9%99%E7%83%AF"
+    },
+    {
+      "term": "环氧乙烷",
+      "english": "Ethylene oxide",
+      "aliases": [],
+      "pinyin": "huan yang yi wan",
+      "triggers": [
+        "huanyangyiwan",
+        "hyyw",
+        "huanyyw",
+        "huanyangyw"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%8E%AF%E6%B0%A7%E4%B9%99%E7%83%B7"
+    },
+    {
+      "term": "丙烯酸",
+      "english": "Acrylic acid",
+      "aliases": [],
+      "pinyin": "bing xi suan",
+      "triggers": [
+        "bingxisuan",
+        "bxs",
+        "bingxs",
+        "bingxis"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B8%99%E7%83%AF%E9%85%B8"
+    },
+    {
+      "term": "苯甲酸",
+      "english": "Benzoic acid",
+      "aliases": [],
+      "pinyin": "ben jia suan",
+      "triggers": [
+        "benjiasuan",
+        "bjs",
+        "benjs",
+        "benjias"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%8B%AF%E7%94%B2%E9%85%B8"
+    },
+    {
+      "term": "水杨酸",
+      "english": "Salicylic acid",
+      "aliases": [],
+      "pinyin": "shui yang suan",
+      "triggers": [
+        "shuiyangsuan",
+        "sys",
+        "shuiys",
+        "shuiyangs"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E6%A5%8A%E9%85%B8"
+    },
+    {
+      "term": "乳酸",
+      "english": "Lactic acid",
+      "aliases": [],
+      "pinyin": "ru suan",
+      "triggers": [
+        "rusuan",
+        "rs",
+        "rus"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B9%B3%E9%85%B8"
+    },
+    {
+      "term": "苹果酸",
+      "english": "Malic acid",
+      "aliases": [],
+      "pinyin": "ping guo suan",
+      "triggers": [
+        "pingguosuan",
+        "pgs",
+        "pinggs",
+        "pingguos"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E8%8B%B9%E6%9E%9C%E9%85%B8"
+    },
+    {
+      "term": "酒石酸",
+      "english": "Tartaric acid",
+      "aliases": [],
+      "pinyin": "jiu shi suan",
+      "triggers": [
+        "jiushisuan",
+        "jss",
+        "jiuss",
+        "jiushis"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%85%92%E7%9F%B3%E9%85%B8"
+    },
+    {
+      "term": "硬脂酸",
+      "english": "Stearic acid",
+      "aliases": [],
+      "pinyin": "ying zhi suan",
+      "triggers": [
+        "yingzhisuan",
+        "yzs",
+        "yingzs",
+        "yingzhis"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E7%A1%AC%E8%84%82%E9%85%B8"
+    },
+    {
+      "term": "油酸",
+      "english": "Oleic acid",
+      "aliases": [],
+      "pinyin": "you suan",
+      "triggers": [
+        "yousuan",
+        "ys",
+        "yous"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%B2%B9%E9%85%B8"
+    },
+    {
+      "term": "三聚氰胺",
+      "english": "Melamine",
+      "aliases": [],
+      "pinyin": "san ju qing an",
+      "triggers": [
+        "sanjuqingan",
+        "sjqa",
+        "sanjqa",
+        "sanjuqa"
+      ],
+      "source": "中文维基百科（试点核验）",
+      "sourceUrl": "https://zh.wikipedia.org/wiki/%E4%B8%89%E8%81%9A%E6%B0%B0%E8%83%BA"
+    }
+  ]
+}

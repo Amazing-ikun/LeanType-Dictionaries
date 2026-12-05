@@ -12,6 +12,18 @@
       "fallbackDownloadUrl": "https://cdn.jsdelivr.net/gh/Amazing-ikun/LeanType-Dictionaries@main/cs/2026.12/cs.json",
       "sha256": "3cee6faa5a7c021ee59490b2ae4986894c679ed6ebad806accef8ac3354e2a5b",
       "minAppVersion": "4.4.0"
+    },
+    {
+      "id": "chemistry",
+      "name": "化学",
+      "versionCode": 20261205,
+      "versionName": "2026.12",
+      "updatedAt": "2026-12-05",
+      "termCount": 235,
+      "downloadUrl": "https://raw.githubusercontent.com/Amazing-ikun/LeanType-Dictionaries/main/chemistry/2026.12/chemistry.json",
+      "fallbackDownloadUrl": "https://cdn.jsdelivr.net/gh/Amazing-ikun/LeanType-Dictionaries@main/chemistry/2026.12/chemistry.json",
+      "sha256": "c9f8019fd1c8f63a6e2198b058ecb991612c57365caaf979ef7cac31f92a8d04",
+      "minAppVersion": "4.4.0"
     }
   ]
 }
