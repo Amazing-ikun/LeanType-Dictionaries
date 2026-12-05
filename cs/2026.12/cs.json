@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "cs",
   "name": "计算机科学",
-  "versionCode": 20261205,
-  "versionName": "2026.12",
+  "versionCode": 20261206,
+  "versionName": "2026.12.1",
   "updatedAt": "2026-12-05",
   "terms": [
     {
@@ -3070,6 +3070,20 @@
         "xunzyw",
         "xunizyw",
         "vpn"
+      ]
+    },
+    {
+      "term": "上下文窗口",
+      "english": "Context Window",
+      "aliases": [
+        "上下文长度"
+      ],
+      "pinyin": "shang xia wen chuang kou",
+      "triggers": [
+        "shangxiawenchuangkou",
+        "sxwck",
+        "shangxwck",
+        "shangxiawck"
       ]
     }
   ]
