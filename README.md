@@ -7,6 +7,7 @@ LeanType 专业词典数据仓库。每个领域独立文件、独立版本。
 ```text
 manifest.json
 cs/2026.12/cs.json
+chemistry/2026.12/chemistry.json
 ```
 
 ## 发布规则
@@ -15,7 +16,7 @@ cs/2026.12/cs.json
 2. 重新计算 `cs.json` 的 SHA-256，写入 `manifest.json`。
 3. `downloadUrl` 指向版本化文件；`fallbackDownloadUrl` 可指向 jsDelivr 镜像。
 4. 词典 JSON 必须符合 `schemaVersion: 1`，触发词仅允许小写字母，长度 2–20。
-5. 当前 `cs` 为试点数据，稳定术语尚需逐条补权威来源 URL。
+5. 当前 `cs`、`chemistry` 均为试点数据，稳定术语尚需逐条补权威来源 URL。
 
 ## 应用内更新
 
