@@ -1,0 +1,3076 @@
+{
+  "schemaVersion": 1,
+  "id": "cs",
+  "name": "计算机科学",
+  "versionCode": 20261205,
+  "versionName": "2026.12",
+  "updatedAt": "2026-12-05",
+  "terms": [
+    {
+      "term": "人工智能",
+      "english": "Artificial Intelligence",
+      "aliases": [],
+      "pinyin": "ren gong zhi neng",
+      "triggers": [
+        "rengongzhineng",
+        "rgzn",
+        "rengzn",
+        "rengongzn"
+      ]
+    },
+    {
+      "term": "机器学习",
+      "english": "Machine Learning",
+      "aliases": [],
+      "pinyin": "ji qi xue xi",
+      "triggers": [
+        "jiqixuexi",
+        "jqxx",
+        "jiqxx",
+        "jiqixx"
+      ]
+    },
+    {
+      "term": "深度学习",
+      "english": "Deep Learning",
+      "aliases": [],
+      "pinyin": "shen du xue xi",
+      "triggers": [
+        "shenduxuexi",
+        "sdxx",
+        "shendxx",
+        "shenduxx"
+      ]
+    },
+    {
+      "term": "自然语言处理",
+      "english": "Natural Language Processing",
+      "aliases": [],
+      "pinyin": "zi ran yu yan chu li",
+      "triggers": [
+        "ziranyuyanchuli",
+        "zryycl",
+        "ziryycl",
+        "ziranyycl"
+      ]
+    },
+    {
+      "term": "计算机视觉",
+      "english": "Computer Vision",
+      "aliases": [],
+      "pinyin": "ji suan ji shi jue",
+      "triggers": [
+        "jisuanjishijue",
+        "jsjsj",
+        "jisjsj",
+        "jisuanjsj"
+      ]
+    },
+    {
+      "term": "神经网络",
+      "english": "Neural Network",
+      "aliases": [],
+      "pinyin": "shen jing wang luo",
+      "triggers": [
+        "shenjingwangluo",
+        "sjwl",
+        "shenjwl",
+        "shenjingwl"
+      ]
+    },
+    {
+      "term": "卷积神经网络",
+      "english": "Convolutional Neural Network",
+      "aliases": [],
+      "pinyin": "juan ji shen jing wang luo",
+      "triggers": [
+        "jjsjwl",
+        "juanjsjwl",
+        "juanjisjwl"
+      ]
+    },
+    {
+      "term": "循环神经网络",
+      "english": "Recurrent Neural Network",
+      "aliases": [],
+      "pinyin": "xun huan shen jing wang luo",
+      "triggers": [
+        "xhsjwl",
+        "xunhsjwl",
+        "xunhuansjwl"
+      ]
+    },
+    {
+      "term": "长短期记忆网络",
+      "english": "Long Short-Term Memory",
+      "aliases": [
+        "LSTM"
+      ],
+      "pinyin": "chang duan qi ji yi wang luo",
+      "triggers": [
+        "cdqjywl",
+        "changdqjywl",
+        "changduanqjywl",
+        "lstm"
+      ]
+    },
+    {
+      "term": "生成对抗网络",
+      "english": "Generative Adversarial Network",
+      "aliases": [
+        "GAN"
+      ],
+      "pinyin": "sheng cheng dui kang wang luo",
+      "triggers": [
+        "scdkwl",
+        "shengcdkwl",
+        "shengchengdkwl",
+        "gan"
+      ]
+    },
+    {
+      "term": "支持向量机",
+      "english": "Support Vector Machine",
+      "aliases": [],
+      "pinyin": "zhi chi xiang liang ji",
+      "triggers": [
+        "zhichixiangliangji",
+        "zcxlj",
+        "zhicxlj",
+        "zhichixlj"
+      ]
+    },
+    {
+      "term": "决策树",
+      "english": "Decision Tree",
+      "aliases": [],
+      "pinyin": "jue ce shu",
+      "triggers": [
+        "jueceshu",
+        "jcs",
+        "juecs",
+        "jueces"
+      ]
+    },
+    {
+      "term": "随机森林",
+      "english": "Random Forest",
+      "aliases": [],
+      "pinyin": "sui ji sen lin",
+      "triggers": [
+        "suijisenlin",
+        "sjsl",
+        "suijsl",
+        "suijisl"
+      ]
+    },
+    {
+      "term": "梯度提升决策树",
+      "english": "Gradient Boosting Decision Tree",
+      "aliases": [
+        "GBDT"
+      ],
+      "pinyin": "ti du ti sheng jue ce shu",
+      "triggers": [
+        "tidutishengjueceshu",
+        "tdtsjcs",
+        "tidtsjcs",
+        "tidutsjcs",
+        "gbdt"
+      ]
+    },
+    {
+      "term": "聚类",
+      "english": "Clustering",
+      "aliases": [],
+      "pinyin": "ju lei",
+      "triggers": [
+        "julei",
+        "jl",
+        "jul"
+      ]
+    },
+    {
+      "term": "主成分分析",
+      "english": "Principal Component Analysis",
+      "aliases": [
+        "PCA"
+      ],
+      "pinyin": "zhu cheng fen fen xi",
+      "triggers": [
+        "zhuchengfenfenxi",
+        "zcffx",
+        "zhucffx",
+        "zhuchengffx",
+        "pca"
+      ]
+    },
+    {
+      "term": "因子分析",
+      "english": "Factor Analysis",
+      "aliases": [],
+      "pinyin": "yin zi fen xi",
+      "triggers": [
+        "yinzifenxi",
+        "yzfx",
+        "yinzfx",
+        "yinzifx"
+      ]
+    },
+    {
+      "term": "线性回归",
+      "english": "Linear Regression",
+      "aliases": [],
+      "pinyin": "xian xing hui gui",
+      "triggers": [
+        "xianxinghuigui",
+        "xxhg",
+        "xianxhg",
+        "xianxinghg"
+      ]
+    },
+    {
+      "term": "逻辑回归",
+      "english": "Logistic Regression",
+      "aliases": [],
+      "pinyin": "luo ji hui gui",
+      "triggers": [
+        "luojihuigui",
+        "ljhg",
+        "luojhg",
+        "luojihg"
+      ]
+    },
+    {
+      "term": "贝叶斯网络",
+      "english": "Bayesian Network",
+      "aliases": [],
+      "pinyin": "bei ye si wang luo",
+      "triggers": [
+        "beiyesiwangluo",
+        "byswl",
+        "beiyswl",
+        "beiyeswl"
+      ]
+    },
+    {
+      "term": "隐马尔可夫模型",
+      "english": "Hidden Markov Model",
+      "aliases": [
+        "HMM"
+      ],
+      "pinyin": "yin ma er ke fu mo xing",
+      "triggers": [
+        "yinmaerkefumoxing",
+        "ymekfmx",
+        "yinmekfmx",
+        "yinmaekfmx",
+        "hmm"
+      ]
+    },
+    {
+      "term": "条件随机场",
+      "english": "Conditional Random Field",
+      "aliases": [
+        "CRF"
+      ],
+      "pinyin": "tiao jian sui ji chang",
+      "triggers": [
+        "tiaojiansuijichang",
+        "tjsjc",
+        "tiaojsjc",
+        "tiaojiansjc",
+        "crf"
+      ]
+    },
+    {
+      "term": "文本分类",
+      "english": "Text Classification",
+      "aliases": [],
+      "pinyin": "wen ben fen lei",
+      "triggers": [
+        "wenbenfenlei",
+        "wbfl",
+        "wenbfl",
+        "wenbenfl"
+      ]
+    },
+    {
+      "term": "情感分析",
+      "english": "Sentiment Analysis",
+      "aliases": [],
+      "pinyin": "qing gan fen xi",
+      "triggers": [
+        "qingganfenxi",
+        "qgfx",
+        "qinggfx",
+        "qingganfx"
+      ]
+    },
+    {
+      "term": "命名实体识别",
+      "english": "Named Entity Recognition",
+      "aliases": [
+        "NER"
+      ],
+      "pinyin": "ming ming shi ti shi bie",
+      "triggers": [
+        "mingmingshitishibie",
+        "mmstsb",
+        "mingmstsb",
+        "mingmingstsb",
+        "ner"
+      ]
+    },
+    {
+      "term": "信息抽取",
+      "english": "Information Extraction",
+      "aliases": [],
+      "pinyin": "xin xi chou qu",
+      "triggers": [
+        "xinxichouqu",
+        "xxcq",
+        "xinxcq",
+        "xinxicq"
+      ]
+    },
+    {
+      "term": "知识图谱",
+      "english": "Knowledge Graph",
+      "aliases": [],
+      "pinyin": "zhi shi tu pu",
+      "triggers": [
+        "zhishitupu",
+        "zstp",
+        "zhistp",
+        "zhishitp"
+      ]
+    },
+    {
+      "term": "图神经网络",
+      "english": "Graph Neural Network",
+      "aliases": [],
+      "pinyin": "tu shen jing wang luo",
+      "triggers": [
+        "tushenjingwangluo",
+        "tsjwl",
+        "tusjwl",
+        "tushenjwl"
+      ]
+    },
+    {
+      "term": "迁移学习",
+      "english": "Transfer Learning",
+      "aliases": [],
+      "pinyin": "qian yi xue xi",
+      "triggers": [
+        "qianyixuexi",
+        "qyxx",
+        "qianyxx",
+        "qianyixx"
+      ]
+    },
+    {
+      "term": "元学习",
+      "english": "Meta Learning",
+      "aliases": [],
+      "pinyin": "yuan xue xi",
+      "triggers": [
+        "yuanxuexi",
+        "yxx",
+        "yuanxx",
+        "yuanxuex"
+      ]
+    },
+    {
+      "term": "强化学习",
+      "english": "Reinforcement Learning",
+      "aliases": [],
+      "pinyin": "qiang hua xue xi",
+      "triggers": [
+        "qianghuaxuexi",
+        "qhxx",
+        "qianghxx",
+        "qianghuaxx"
+      ]
+    },
+    {
+      "term": "多任务学习",
+      "english": "Multi-Task Learning",
+      "aliases": [],
+      "pinyin": "duo ren wu xue xi",
+      "triggers": [
+        "duorenwuxuexi",
+        "drwxx",
+        "duorwxx",
+        "duorenwxx"
+      ]
+    },
+    {
+      "term": "端到端学习",
+      "english": "End-to-End Learning",
+      "aliases": [],
+      "pinyin": "duan dao duan xue xi",
+      "triggers": [
+        "duandaoduanxuexi",
+        "dddxx",
+        "duanddxx",
+        "duandaodxx"
+      ]
+    },
+    {
+      "term": "多模态学习",
+      "english": "Multimodal Learning",
+      "aliases": [],
+      "pinyin": "duo mo tai xue xi",
+      "triggers": [
+        "duomotaixuexi",
+        "dmtxx",
+        "duomtxx",
+        "duomotxx"
+      ]
+    },
+    {
+      "term": "联邦学习",
+      "english": "Federated Learning",
+      "aliases": [],
+      "pinyin": "lian bang xue xi",
+      "triggers": [
+        "lianbangxuexi",
+        "lbxx",
+        "lianbxx",
+        "lianbangxx"
+      ]
+    },
+    {
+      "term": "自监督学习",
+      "english": "Self-Supervised Learning",
+      "aliases": [],
+      "pinyin": "zi jian du xue xi",
+      "triggers": [
+        "zijianduxuexi",
+        "zjdxx",
+        "zijdxx",
+        "zijiandxx"
+      ]
+    },
+    {
+      "term": "生成模型",
+      "english": "Generative Model",
+      "aliases": [],
+      "pinyin": "sheng cheng mo xing",
+      "triggers": [
+        "shengchengmoxing",
+        "scmx",
+        "shengcmx",
+        "shengchengmx"
+      ]
+    },
+    {
+      "term": "数据库",
+      "english": "Database",
+      "aliases": [],
+      "pinyin": "shu ju ku",
+      "triggers": [
+        "shujuku",
+        "sjk",
+        "shujk",
+        "shujuk"
+      ]
+    },
+    {
+      "term": "数据仓库",
+      "english": "Data Warehouse",
+      "aliases": [],
+      "pinyin": "shu ju cang ku",
+      "triggers": [
+        "shujucangku",
+        "sjck",
+        "shujck",
+        "shujuck"
+      ]
+    },
+    {
+      "term": "数据集市",
+      "english": "Data Mart",
+      "aliases": [],
+      "pinyin": "shu ju ji shi",
+      "triggers": [
+        "shujujishi",
+        "sjjs",
+        "shujjs",
+        "shujujs"
+      ]
+    },
+    {
+      "term": "关系数据库",
+      "english": "Relational Database",
+      "aliases": [],
+      "pinyin": "guan xi shu ju ku",
+      "triggers": [
+        "guanxishujuku",
+        "gxsjk",
+        "guanxsjk",
+        "guanxisjk"
+      ]
+    },
+    {
+      "term": "非关系数据库",
+      "english": "NoSQL Database",
+      "aliases": [],
+      "pinyin": "fei guan xi shu ju ku",
+      "triggers": [
+        "feiguanxishujuku",
+        "fgxsjk",
+        "feigxsjk",
+        "feiguanxsjk"
+      ]
+    },
+    {
+      "term": "键值数据库",
+      "english": "Key-Value Database",
+      "aliases": [],
+      "pinyin": "jian zhi shu ju ku",
+      "triggers": [
+        "jianzhishujuku",
+        "jzsjk",
+        "jianzsjk",
+        "jianzhisjk"
+      ]
+    },
+    {
+      "term": "文档数据库",
+      "english": "Document Database",
+      "aliases": [],
+      "pinyin": "wen dang shu ju ku",
+      "triggers": [
+        "wendangshujuku",
+        "wdsjk",
+        "wendsjk",
+        "wendangsjk"
+      ]
+    },
+    {
+      "term": "列式数据库",
+      "english": "Column-oriented Database",
+      "aliases": [],
+      "pinyin": "lie shi shu ju ku",
+      "triggers": [
+        "lieshishujuku",
+        "lssjk",
+        "liessjk",
+        "lieshisjk"
+      ]
+    },
+    {
+      "term": "时间序列数据库",
+      "english": "Time Series Database",
+      "aliases": [],
+      "pinyin": "shi jian xu lie shu ju ku",
+      "triggers": [
+        "shijianxulieshujuku",
+        "sjxlsjk",
+        "shijxlsjk",
+        "shijianxlsjk"
+      ]
+    },
+    {
+      "term": "图数据库",
+      "english": "Graph Database",
+      "aliases": [],
+      "pinyin": "tu shu ju ku",
+      "triggers": [
+        "tushujuku",
+        "tsjk",
+        "tusjk",
+        "tushujk"
+      ]
+    },
+    {
+      "term": "事务",
+      "english": "Transaction",
+      "aliases": [],
+      "pinyin": "shi wu",
+      "triggers": [
+        "shiwu",
+        "sw",
+        "shiw"
+      ]
+    },
+    {
+      "term": "ACID特性",
+      "english": "ACID Properties",
+      "aliases": [],
+      "pinyin": "acid te xing",
+      "triggers": [
+        "acidtexing",
+        "acidtx",
+        "acidtex",
+        "acid"
+      ]
+    },
+    {
+      "term": "分布式数据库",
+      "english": "Distributed Database",
+      "aliases": [],
+      "pinyin": "fen bu shi shu ju ku",
+      "triggers": [
+        "fenbushishujuku",
+        "fbssjk",
+        "fenbssjk",
+        "fenbussjk"
+      ]
+    },
+    {
+      "term": "主键",
+      "english": "Primary Key",
+      "aliases": [],
+      "pinyin": "zhu jian",
+      "triggers": [
+        "zhujian",
+        "zj",
+        "zhuj"
+      ]
+    },
+    {
+      "term": "外键",
+      "english": "Foreign Key",
+      "aliases": [],
+      "pinyin": "wai jian",
+      "triggers": [
+        "waijian",
+        "wj",
+        "waij"
+      ]
+    },
+    {
+      "term": "索引",
+      "english": "Index",
+      "aliases": [],
+      "pinyin": "suo yin",
+      "triggers": [
+        "suoyin",
+        "sy",
+        "suoy"
+      ]
+    },
+    {
+      "term": "视图",
+      "english": "View",
+      "aliases": [],
+      "pinyin": "shi tu",
+      "triggers": [
+        "shitu",
+        "st",
+        "shit"
+      ]
+    },
+    {
+      "term": "存储过程",
+      "english": "Stored Procedure",
+      "aliases": [],
+      "pinyin": "cun chu guo cheng",
+      "triggers": [
+        "cunchuguocheng",
+        "ccgc",
+        "cuncgc",
+        "cunchugc"
+      ]
+    },
+    {
+      "term": "触发器",
+      "english": "Trigger",
+      "aliases": [],
+      "pinyin": "chu fa qi",
+      "triggers": [
+        "chufaqi",
+        "cfq",
+        "chufq",
+        "chufaq"
+      ]
+    },
+    {
+      "term": "事务日志",
+      "english": "Transaction Log",
+      "aliases": [],
+      "pinyin": "shi wu ri zhi",
+      "triggers": [
+        "shiwurizhi",
+        "swrz",
+        "shiwrz",
+        "shiwurz"
+      ]
+    },
+    {
+      "term": "数据字典",
+      "english": "Data Dictionary",
+      "aliases": [],
+      "pinyin": "shu ju zi dian",
+      "triggers": [
+        "shujuzidian",
+        "sjzd",
+        "shujzd",
+        "shujuzd"
+      ]
+    },
+    {
+      "term": "数据模型",
+      "english": "Data Model",
+      "aliases": [],
+      "pinyin": "shu ju mo xing",
+      "triggers": [
+        "shujumoxing",
+        "sjmx",
+        "shujmx",
+        "shujumx"
+      ]
+    },
+    {
+      "term": "实体-关系图",
+      "english": "Entity-Relationship Diagram",
+      "aliases": [
+        "ER图"
+      ],
+      "pinyin": "shi ti guan xi tu",
+      "triggers": [
+        "shitiguanxitu",
+        "stgxt",
+        "shitgxt",
+        "shitigxt"
+      ]
+    },
+    {
+      "term": "数据流图",
+      "english": "Data Flow Diagram",
+      "aliases": [],
+      "pinyin": "shu ju liu tu",
+      "triggers": [
+        "shujuliutu",
+        "sjlt",
+        "shujlt",
+        "shujult"
+      ]
+    },
+    {
+      "term": "数据仓库建模",
+      "english": "Data Warehouse Modelling",
+      "aliases": [],
+      "pinyin": "shu ju cang ku jian mo",
+      "triggers": [
+        "shujucangkujianmo",
+        "sjckjm",
+        "shujckjm",
+        "shujuckjm"
+      ]
+    },
+    {
+      "term": "星型模式",
+      "english": "Star Schema",
+      "aliases": [],
+      "pinyin": "xing xing mo shi",
+      "triggers": [
+        "xingxingmoshi",
+        "xxms",
+        "xingxms",
+        "xingxingms"
+      ]
+    },
+    {
+      "term": "雪花模式",
+      "english": "Snowflake Schema",
+      "aliases": [],
+      "pinyin": "xue hua mo shi",
+      "triggers": [
+        "xuehuamoshi",
+        "xhms",
+        "xuehms",
+        "xuehuams"
+      ]
+    },
+    {
+      "term": "ETL",
+      "english": "Extract, Transform, Load",
+      "aliases": [
+        "Extract, Transform, Load"
+      ],
+      "pinyin": "e t l",
+      "triggers": [
+        "etl"
+      ]
+    },
+    {
+      "term": "数据集成",
+      "english": "Data Integration",
+      "aliases": [],
+      "pinyin": "shu ju ji cheng",
+      "triggers": [
+        "shujujicheng",
+        "sjjc",
+        "shujjc",
+        "shujujc"
+      ]
+    },
+    {
+      "term": "数据清洗",
+      "english": "Data Cleaning",
+      "aliases": [],
+      "pinyin": "shu ju qing xi",
+      "triggers": [
+        "shujuqingxi",
+        "sjqx",
+        "shujqx",
+        "shujuqx"
+      ]
+    },
+    {
+      "term": "数据质量",
+      "english": "Data Quality",
+      "aliases": [],
+      "pinyin": "shu ju zhi liang",
+      "triggers": [
+        "shujuzhiliang",
+        "sjzl",
+        "shujzl",
+        "shujuzl"
+      ]
+    },
+    {
+      "term": "数据挖掘",
+      "english": "Data Mining",
+      "aliases": [],
+      "pinyin": "shu ju wa jue",
+      "triggers": [
+        "shujuwajue",
+        "sjwj",
+        "shujwj",
+        "shujuwj"
+      ]
+    },
+    {
+      "term": "推荐系统",
+      "english": "Recommender System",
+      "aliases": [],
+      "pinyin": "tui jian xi tong",
+      "triggers": [
+        "tuijianxitong",
+        "tjxt",
+        "tuijxt",
+        "tuijianxt"
+      ]
+    },
+    {
+      "term": "搜索引擎",
+      "english": "Search Engine",
+      "aliases": [],
+      "pinyin": "sou suo yin qing",
+      "triggers": [
+        "sousuoyinqing",
+        "ssyq",
+        "sousyq",
+        "sousuoyq"
+      ]
+    },
+    {
+      "term": "全文检索",
+      "english": "Full-text Search",
+      "aliases": [],
+      "pinyin": "quan wen jian suo",
+      "triggers": [
+        "quanwenjiansuo",
+        "qwjs",
+        "quanwjs",
+        "quanwenjs"
+      ]
+    },
+    {
+      "term": "数据可视化",
+      "english": "Data Visualization",
+      "aliases": [],
+      "pinyin": "shu ju ke shi hua",
+      "triggers": [
+        "shujukeshihua",
+        "sjksh",
+        "shujksh",
+        "shujuksh"
+      ]
+    },
+    {
+      "term": "数据加密",
+      "english": "Data Encryption",
+      "aliases": [],
+      "pinyin": "shu ju jia mi",
+      "triggers": [
+        "shujujiami",
+        "sjjm",
+        "shujjm",
+        "shujujm"
+      ]
+    },
+    {
+      "term": "数据脱敏",
+      "english": "Data Masking",
+      "aliases": [],
+      "pinyin": "shu ju tuo min",
+      "triggers": [
+        "shujutuomin",
+        "sjtm",
+        "shujtm",
+        "shujutm"
+      ]
+    },
+    {
+      "term": "数据湖",
+      "english": "Data Lake",
+      "aliases": [],
+      "pinyin": "shu ju hu",
+      "triggers": [
+        "shujuhu",
+        "sjh",
+        "shujh",
+        "shujuh"
+      ]
+    },
+    {
+      "term": "流式处理",
+      "english": "Stream Processing",
+      "aliases": [],
+      "pinyin": "liu shi chu li",
+      "triggers": [
+        "liushichuli",
+        "lscl",
+        "liuscl",
+        "liushicl"
+      ]
+    },
+    {
+      "term": "时间序列分析",
+      "english": "Time Series Analysis",
+      "aliases": [],
+      "pinyin": "shi jian xu lie fen xi",
+      "triggers": [
+        "shijianxuliefenxi",
+        "sjxlfx",
+        "shijxlfx",
+        "shijianxlfx"
+      ]
+    },
+    {
+      "term": "计算机网络",
+      "english": "Computer Network",
+      "aliases": [],
+      "pinyin": "ji suan ji wang luo",
+      "triggers": [
+        "jisuanjiwangluo",
+        "jsjwl",
+        "jisjwl",
+        "jisuanjwl"
+      ]
+    },
+    {
+      "term": "局域网",
+      "english": "Local Area Network",
+      "aliases": [],
+      "pinyin": "ju yu wang",
+      "triggers": [
+        "juyuwang",
+        "jyw",
+        "juyw",
+        "juyuw"
+      ]
+    },
+    {
+      "term": "广域网",
+      "english": "Wide Area Network",
+      "aliases": [],
+      "pinyin": "guang yu wang",
+      "triggers": [
+        "guangyuwang",
+        "gyw",
+        "guangyw",
+        "guangyuw"
+      ]
+    },
+    {
+      "term": "城域网",
+      "english": "Metropolitan Area Network",
+      "aliases": [],
+      "pinyin": "cheng yu wang",
+      "triggers": [
+        "chengyuwang",
+        "cyw",
+        "chengyw",
+        "chengyuw"
+      ]
+    },
+    {
+      "term": "网络协议",
+      "english": "Network Protocol",
+      "aliases": [],
+      "pinyin": "wang luo xie yi",
+      "triggers": [
+        "wangluoxieyi",
+        "wlxy",
+        "wanglxy",
+        "wangluoxy"
+      ]
+    },
+    {
+      "term": "TCP/IP协议",
+      "english": "TCP/IP Protocol",
+      "aliases": [
+        "传输控制协议/互联网协议"
+      ],
+      "pinyin": "tcpip xie yi",
+      "triggers": [
+        "tcpipxieyi",
+        "tcpipxy",
+        "tcpipxiey",
+        "tcpip"
+      ]
+    },
+    {
+      "term": "HTTP协议",
+      "english": "Hypertext Transfer Protocol",
+      "aliases": [
+        "超文本传输协议"
+      ],
+      "pinyin": "http xie yi",
+      "triggers": [
+        "httpxieyi",
+        "httpxy",
+        "httpxiey",
+        "http"
+      ]
+    },
+    {
+      "term": "FTP协议",
+      "english": "File Transfer Protocol",
+      "aliases": [
+        "文件传输协议"
+      ],
+      "pinyin": "ftp xie yi",
+      "triggers": [
+        "ftpxieyi",
+        "ftpxy",
+        "ftpxiey",
+        "ftp"
+      ]
+    },
+    {
+      "term": "SMTP协议",
+      "english": "Simple Mail Transfer Protocol",
+      "aliases": [
+        "简单邮件传输协议"
+      ],
+      "pinyin": "smtp xie yi",
+      "triggers": [
+        "smtpxieyi",
+        "smtpxy",
+        "smtpxiey",
+        "smtp"
+      ]
+    },
+    {
+      "term": "DNS协议",
+      "english": "Domain Name System",
+      "aliases": [
+        "域名系统"
+      ],
+      "pinyin": "dns xie yi",
+      "triggers": [
+        "dnsxieyi",
+        "dnsxy",
+        "dnsxiey",
+        "dns"
+      ]
+    },
+    {
+      "term": "路由器",
+      "english": "Router",
+      "aliases": [],
+      "pinyin": "lu you qi",
+      "triggers": [
+        "luyouqi",
+        "lyq",
+        "luyq",
+        "luyouq"
+      ]
+    },
+    {
+      "term": "交换机",
+      "english": "Switch",
+      "aliases": [],
+      "pinyin": "jiao huan ji",
+      "triggers": [
+        "jiaohuanji",
+        "jhj",
+        "jiaohj",
+        "jiaohuanj"
+      ]
+    },
+    {
+      "term": "集线器",
+      "english": "Hub",
+      "aliases": [],
+      "pinyin": "ji xian qi",
+      "triggers": [
+        "jixianqi",
+        "jxq",
+        "jixq",
+        "jixianq"
+      ]
+    },
+    {
+      "term": "防火墙",
+      "english": "Firewall",
+      "aliases": [],
+      "pinyin": "fang huo qiang",
+      "triggers": [
+        "fanghuoqiang",
+        "fhq",
+        "fanghq",
+        "fanghuoq"
+      ]
+    },
+    {
+      "term": "虚拟局域网",
+      "english": "Virtual Local Area Network",
+      "aliases": [
+        "VLAN"
+      ],
+      "pinyin": "xu ni ju yu wang",
+      "triggers": [
+        "xunijuyuwang",
+        "xnjyw",
+        "xunjyw",
+        "xunijyw",
+        "vlan"
+      ]
+    },
+    {
+      "term": "网络拓扑结构",
+      "english": "Network Topology",
+      "aliases": [],
+      "pinyin": "wang luo tuo pu jie gou",
+      "triggers": [
+        "wangluotuopujiegou",
+        "wltpjg",
+        "wangltpjg",
+        "wangluotpjg"
+      ]
+    },
+    {
+      "term": "星型拓扑",
+      "english": "Star Topology",
+      "aliases": [],
+      "pinyin": "xing xing tuo pu",
+      "triggers": [
+        "xingxingtuopu",
+        "xxtp",
+        "xingxtp",
+        "xingxingtp"
+      ]
+    },
+    {
+      "term": "环型拓扑",
+      "english": "Ring Topology",
+      "aliases": [],
+      "pinyin": "huan xing tuo pu",
+      "triggers": [
+        "huanxingtuopu",
+        "hxtp",
+        "huanxtp",
+        "huanxingtp"
+      ]
+    },
+    {
+      "term": "总线拓扑",
+      "english": "Bus Topology",
+      "aliases": [],
+      "pinyin": "zong xian tuo pu",
+      "triggers": [
+        "zongxiantuopu",
+        "zxtp",
+        "zongxtp",
+        "zongxiantp"
+      ]
+    },
+    {
+      "term": "树型拓扑",
+      "english": "Tree Topology",
+      "aliases": [],
+      "pinyin": "shu xing tuo pu",
+      "triggers": [
+        "shuxingtuopu",
+        "sxtp",
+        "shuxtp",
+        "shuxingtp"
+      ]
+    },
+    {
+      "term": "网状拓扑",
+      "english": "Mesh Topology",
+      "aliases": [],
+      "pinyin": "wang zhuang tuo pu",
+      "triggers": [
+        "wangzhuangtuopu",
+        "wztp",
+        "wangztp",
+        "wangzhuangtp"
+      ]
+    },
+    {
+      "term": "无线网络",
+      "english": "Wireless Network",
+      "aliases": [],
+      "pinyin": "wu xian wang luo",
+      "triggers": [
+        "wuxianwangluo",
+        "wxwl",
+        "wuxwl",
+        "wuxianwl"
+      ]
+    },
+    {
+      "term": "蓝牙",
+      "english": "Bluetooth",
+      "aliases": [],
+      "pinyin": "lan ya",
+      "triggers": [
+        "lanya",
+        "ly",
+        "lany"
+      ]
+    },
+    {
+      "term": "Wi-Fi",
+      "english": "Wireless Fidelity",
+      "aliases": [],
+      "pinyin": "w i f i",
+      "triggers": [
+        "wifi"
+      ]
+    },
+    {
+      "term": "网络地址转换",
+      "english": "Network Address Translation",
+      "aliases": [
+        "NAT"
+      ],
+      "pinyin": "wang luo di zhi zhuan huan",
+      "triggers": [
+        "wldzzh",
+        "wangldzzh",
+        "wangluodzzh",
+        "nat"
+      ]
+    },
+    {
+      "term": "网络管理",
+      "english": "Network Management",
+      "aliases": [],
+      "pinyin": "wang luo guan li",
+      "triggers": [
+        "wangluoguanli",
+        "wlgl",
+        "wanglgl",
+        "wangluogl"
+      ]
+    },
+    {
+      "term": "网络性能监控",
+      "english": "Network Performance Monitoring",
+      "aliases": [],
+      "pinyin": "wang luo xing neng jian kong",
+      "triggers": [
+        "wlxnjk",
+        "wanglxnjk",
+        "wangluoxnjk"
+      ]
+    },
+    {
+      "term": "网络服务质量",
+      "english": "Quality of Service",
+      "aliases": [
+        "QoS"
+      ],
+      "pinyin": "wang luo fu wu zhi liang",
+      "triggers": [
+        "wangluofuwuzhiliang",
+        "wlfwzl",
+        "wanglfwzl",
+        "wangluofwzl",
+        "qos"
+      ]
+    },
+    {
+      "term": "网络虚拟化",
+      "english": "Network Virtualization",
+      "aliases": [],
+      "pinyin": "wang luo xu ni hua",
+      "triggers": [
+        "wangluoxunihua",
+        "wlxnh",
+        "wanglxnh",
+        "wangluoxnh"
+      ]
+    },
+    {
+      "term": "软件定义网络",
+      "english": "Software-Defined Networking",
+      "aliases": [
+        "SDN"
+      ],
+      "pinyin": "ruan jian ding yi wang luo",
+      "triggers": [
+        "rjdywl",
+        "ruanjdywl",
+        "ruanjiandywl",
+        "sdn"
+      ]
+    },
+    {
+      "term": "网络功能虚拟化",
+      "english": "Network Function Virtualization",
+      "aliases": [
+        "NFV"
+      ],
+      "pinyin": "wang luo gong neng xu ni hua",
+      "triggers": [
+        "wlgnxnh",
+        "wanglgnxnh",
+        "wangluognxnh",
+        "nfv"
+      ]
+    },
+    {
+      "term": "云计算",
+      "english": "Cloud Computing",
+      "aliases": [],
+      "pinyin": "yun ji suan",
+      "triggers": [
+        "yunjisuan",
+        "yjs",
+        "yunjs",
+        "yunjis"
+      ]
+    },
+    {
+      "term": "IaaS",
+      "english": "Infrastructure as a Service",
+      "aliases": [],
+      "pinyin": "i a a s",
+      "triggers": [
+        "iaas"
+      ]
+    },
+    {
+      "term": "PaaS",
+      "english": "Platform as a Service",
+      "aliases": [],
+      "pinyin": "p a a s",
+      "triggers": [
+        "paas"
+      ]
+    },
+    {
+      "term": "SaaS",
+      "english": "Software as a Service",
+      "aliases": [],
+      "pinyin": "s a a s",
+      "triggers": [
+        "saas"
+      ]
+    },
+    {
+      "term": "弹性计算",
+      "english": "Elastic Computing",
+      "aliases": [],
+      "pinyin": "tan xing ji suan",
+      "triggers": [
+        "tanxingjisuan",
+        "txjs",
+        "tanxjs",
+        "tanxingjs"
+      ]
+    },
+    {
+      "term": "负载均衡",
+      "english": "Load Balancing",
+      "aliases": [],
+      "pinyin": "fu zai jun heng",
+      "triggers": [
+        "fuzaijunheng",
+        "fzjh",
+        "fuzjh",
+        "fuzaijh"
+      ]
+    },
+    {
+      "term": "虚拟机",
+      "english": "Virtual Machine",
+      "aliases": [
+        "VM"
+      ],
+      "pinyin": "xu ni ji",
+      "triggers": [
+        "xuniji",
+        "xnj",
+        "xunj",
+        "xunij"
+      ]
+    },
+    {
+      "term": "容器技术",
+      "english": "Container Technology",
+      "aliases": [],
+      "pinyin": "rong qi ji shu",
+      "triggers": [
+        "rongqijishu",
+        "rqjs",
+        "rongqjs",
+        "rongqijs"
+      ]
+    },
+    {
+      "term": "微服务",
+      "english": "Microservices",
+      "aliases": [],
+      "pinyin": "wei fu wu",
+      "triggers": [
+        "weifuwu",
+        "wfw",
+        "weifw",
+        "weifuw"
+      ]
+    },
+    {
+      "term": "分布式系统",
+      "english": "Distributed Systems",
+      "aliases": [],
+      "pinyin": "fen bu shi xi tong",
+      "triggers": [
+        "fenbushixitong",
+        "fbsxt",
+        "fenbsxt",
+        "fenbusxt"
+      ]
+    },
+    {
+      "term": "分布式文件系统",
+      "english": "Distributed File System",
+      "aliases": [],
+      "pinyin": "fen bu shi wen jian xi tong",
+      "triggers": [
+        "fbswjxt",
+        "fenbswjxt",
+        "fenbuswjxt"
+      ]
+    },
+    {
+      "term": "分布式计算",
+      "english": "Distributed Computing",
+      "aliases": [],
+      "pinyin": "fen bu shi ji suan",
+      "triggers": [
+        "fenbushijisuan",
+        "fbsjs",
+        "fenbsjs",
+        "fenbusjs"
+      ]
+    },
+    {
+      "term": "分布式一致性",
+      "english": "Distributed Consistency",
+      "aliases": [],
+      "pinyin": "fen bu shi yi zhi xing",
+      "triggers": [
+        "fenbushiyizhixing",
+        "fbsyzx",
+        "fenbsyzx",
+        "fenbusyzx"
+      ]
+    },
+    {
+      "term": "分布式锁",
+      "english": "Distributed Lock",
+      "aliases": [],
+      "pinyin": "fen bu shi suo",
+      "triggers": [
+        "fenbushisuo",
+        "fbss",
+        "fenbss",
+        "fenbuss"
+      ]
+    },
+    {
+      "term": "容器编排",
+      "english": "Container Orchestration",
+      "aliases": [],
+      "pinyin": "rong qi bian pai",
+      "triggers": [
+        "rongqibianpai",
+        "rqbp",
+        "rongqbp",
+        "rongqibp"
+      ]
+    },
+    {
+      "term": "操作系统",
+      "english": "Operating System",
+      "aliases": [],
+      "pinyin": "cao zuo xi tong",
+      "triggers": [
+        "caozuoxitong",
+        "czxt",
+        "caozxt",
+        "caozuoxt"
+      ]
+    },
+    {
+      "term": "计算机体系结构",
+      "english": "Computer Architecture",
+      "aliases": [],
+      "pinyin": "ji suan ji ti xi jie gou",
+      "triggers": [
+        "jisuanjitixijiegou",
+        "jsjtxjg",
+        "jisjtxjg",
+        "jisuanjtxjg"
+      ]
+    },
+    {
+      "term": "编译原理",
+      "english": "Principles of Compilation",
+      "aliases": [],
+      "pinyin": "bian yi yuan li",
+      "triggers": [
+        "bianyiyuanli",
+        "byyl",
+        "bianyyl",
+        "bianyiyl"
+      ]
+    },
+    {
+      "term": "并行计算",
+      "english": "Parallel Computing",
+      "aliases": [],
+      "pinyin": "bing xing ji suan",
+      "triggers": [
+        "bingxingjisuan",
+        "bxjs",
+        "bingxjs",
+        "bingxingjs"
+      ]
+    },
+    {
+      "term": "微内核架构",
+      "english": "Microkernel Architecture",
+      "aliases": [],
+      "pinyin": "wei nei he jia gou",
+      "triggers": [
+        "weineihejiagou",
+        "wnhjg",
+        "weinhjg",
+        "weineihjg"
+      ]
+    },
+    {
+      "term": "宏内核架构",
+      "english": "Monolithic Kernel Architecture",
+      "aliases": [],
+      "pinyin": "hong nei he jia gou",
+      "triggers": [
+        "hongneihejiagou",
+        "hnhjg",
+        "hongnhjg",
+        "hongneihjg"
+      ]
+    },
+    {
+      "term": "虚拟内存",
+      "english": "Virtual Memory",
+      "aliases": [],
+      "pinyin": "xu ni nei cun",
+      "triggers": [
+        "xunineicun",
+        "xnnc",
+        "xunnc",
+        "xuninc"
+      ]
+    },
+    {
+      "term": "进程调度",
+      "english": "Process Scheduling",
+      "aliases": [],
+      "pinyin": "jin cheng diao du",
+      "triggers": [
+        "jinchengdiaodu",
+        "jcdd",
+        "jincdd",
+        "jinchengdd"
+      ]
+    },
+    {
+      "term": "中断处理",
+      "english": "Interrupt Handling",
+      "aliases": [],
+      "pinyin": "zhong duan chu li",
+      "triggers": [
+        "zhongduanchuli",
+        "zdcl",
+        "zhongdcl",
+        "zhongduancl"
+      ]
+    },
+    {
+      "term": "内存管理",
+      "english": "Memory Management",
+      "aliases": [],
+      "pinyin": "nei cun guan li",
+      "triggers": [
+        "neicunguanli",
+        "ncgl",
+        "neicgl",
+        "neicungl"
+      ]
+    },
+    {
+      "term": "文件系统",
+      "english": "File System",
+      "aliases": [],
+      "pinyin": "wen jian xi tong",
+      "triggers": [
+        "wenjianxitong",
+        "wjxt",
+        "wenjxt",
+        "wenjianxt"
+      ]
+    },
+    {
+      "term": "多线程",
+      "english": "Multithreading",
+      "aliases": [],
+      "pinyin": "duo xian cheng",
+      "triggers": [
+        "duoxiancheng",
+        "dxc",
+        "duoxc",
+        "duoxianc"
+      ]
+    },
+    {
+      "term": "多进程",
+      "english": "Multiprocessing",
+      "aliases": [],
+      "pinyin": "duo jin cheng",
+      "triggers": [
+        "duojincheng",
+        "djc",
+        "duojc",
+        "duojinc"
+      ]
+    },
+    {
+      "term": "内存屏障",
+      "english": "Memory Barrier",
+      "aliases": [],
+      "pinyin": "nei cun ping zhang",
+      "triggers": [
+        "neicunpingzhang",
+        "ncpz",
+        "neicpz",
+        "neicunpz"
+      ]
+    },
+    {
+      "term": "原子操作",
+      "english": "Atomic Operation",
+      "aliases": [],
+      "pinyin": "yuan zi cao zuo",
+      "triggers": [
+        "yuanzicaozuo",
+        "yzcz",
+        "yuanzcz",
+        "yuanzicz"
+      ]
+    },
+    {
+      "term": "死锁",
+      "english": "Deadlock",
+      "aliases": [],
+      "pinyin": "si suo",
+      "triggers": [
+        "sisuo",
+        "ss",
+        "sis"
+      ]
+    },
+    {
+      "term": "活锁",
+      "english": "Live Lock",
+      "aliases": [],
+      "pinyin": "huo suo",
+      "triggers": [
+        "huosuo",
+        "hs",
+        "huos"
+      ]
+    },
+    {
+      "term": "上下文切换",
+      "english": "Context Switch",
+      "aliases": [],
+      "pinyin": "shang xia wen qie huan",
+      "triggers": [
+        "shangxiawenqiehuan",
+        "sxwqh",
+        "shangxwqh",
+        "shangxiawqh"
+      ]
+    },
+    {
+      "term": "内存泄漏",
+      "english": "Memory Leak",
+      "aliases": [],
+      "pinyin": "nei cun xie lou",
+      "triggers": [
+        "neicunxielou",
+        "ncxl",
+        "neicxl",
+        "neicunxl"
+      ]
+    },
+    {
+      "term": "缓存一致性",
+      "english": "Cache Coherence",
+      "aliases": [],
+      "pinyin": "huan cun yi zhi xing",
+      "triggers": [
+        "huancunyizhixing",
+        "hcyzx",
+        "huancyzx",
+        "huancunyzx"
+      ]
+    },
+    {
+      "term": "字节码",
+      "english": "Bytecode",
+      "aliases": [],
+      "pinyin": "zi jie ma",
+      "triggers": [
+        "zijiema",
+        "zjm",
+        "zijm",
+        "zijiem"
+      ]
+    },
+    {
+      "term": "即时编译",
+      "english": "Just-In-Time Compilation",
+      "aliases": [],
+      "pinyin": "ji shi bian yi",
+      "triggers": [
+        "jishibianyi",
+        "jsby",
+        "jisby",
+        "jishiby"
+      ]
+    },
+    {
+      "term": "静态编译",
+      "english": "Static Compilation",
+      "aliases": [],
+      "pinyin": "jing tai bian yi",
+      "triggers": [
+        "jingtaibianyi",
+        "jtby",
+        "jingtby",
+        "jingtaiby"
+      ]
+    },
+    {
+      "term": "动态编译",
+      "english": "Dynamic Compilation",
+      "aliases": [],
+      "pinyin": "dong tai bian yi",
+      "triggers": [
+        "dongtaibianyi",
+        "dtby",
+        "dongtby",
+        "dongtaiby"
+      ]
+    },
+    {
+      "term": "寄存器分配",
+      "english": "Register Allocation",
+      "aliases": [],
+      "pinyin": "ji cun qi fen pei",
+      "triggers": [
+        "jicunqifenpei",
+        "jcqfp",
+        "jicqfp",
+        "jicunqfp"
+      ]
+    },
+    {
+      "term": "代码优化",
+      "english": "Code Optimization",
+      "aliases": [],
+      "pinyin": "dai ma you hua",
+      "triggers": [
+        "daimayouhua",
+        "dmyh",
+        "daimyh",
+        "daimayh"
+      ]
+    },
+    {
+      "term": "并行编程",
+      "english": "Parallel Programming",
+      "aliases": [],
+      "pinyin": "bing xing bian cheng",
+      "triggers": [
+        "bingxingbiancheng",
+        "bxbc",
+        "bingxbc",
+        "bingxingbc"
+      ]
+    },
+    {
+      "term": "函数式编程",
+      "english": "Functional Programming",
+      "aliases": [],
+      "pinyin": "han shu shi bian cheng",
+      "triggers": [
+        "hanshushibiancheng",
+        "hssbc",
+        "hanssbc",
+        "hanshusbc"
+      ]
+    },
+    {
+      "term": "并发编程",
+      "english": "Concurrent Programming",
+      "aliases": [],
+      "pinyin": "bing fa bian cheng",
+      "triggers": [
+        "bingfabiancheng",
+        "bfbc",
+        "bingfbc",
+        "bingfabc"
+      ]
+    },
+    {
+      "term": "并行计算模型",
+      "english": "Parallel Computing Model",
+      "aliases": [],
+      "pinyin": "bing xing ji suan mo xing",
+      "triggers": [
+        "bingxingjisuanmoxing",
+        "bxjsmx",
+        "bingxjsmx",
+        "bingxingjsmx"
+      ]
+    },
+    {
+      "term": "任务并行",
+      "english": "Task Parallelism",
+      "aliases": [],
+      "pinyin": "ren wu bing xing",
+      "triggers": [
+        "renwubingxing",
+        "rwbx",
+        "renwbx",
+        "renwubx"
+      ]
+    },
+    {
+      "term": "数据并行",
+      "english": "Data Parallelism",
+      "aliases": [],
+      "pinyin": "shu ju bing xing",
+      "triggers": [
+        "shujubingxing",
+        "sjbx",
+        "shujbx",
+        "shujubx"
+      ]
+    },
+    {
+      "term": "GPU计算",
+      "english": "GPU Computing",
+      "aliases": [],
+      "pinyin": "gpu ji suan",
+      "triggers": [
+        "gpujisuan",
+        "gpujs",
+        "gpujis",
+        "gpu"
+      ]
+    },
+    {
+      "term": "异步编程",
+      "english": "Asynchronous Programming",
+      "aliases": [],
+      "pinyin": "yi bu bian cheng",
+      "triggers": [
+        "yibubiancheng",
+        "ybbc",
+        "yibbc",
+        "yibubc"
+      ]
+    },
+    {
+      "term": "软件工程",
+      "english": "Software Engineering",
+      "aliases": [],
+      "pinyin": "ruan jian gong cheng",
+      "triggers": [
+        "ruanjiangongcheng",
+        "rjgc",
+        "ruanjgc",
+        "ruanjiangc"
+      ]
+    },
+    {
+      "term": "编程语言",
+      "english": "Programming Language",
+      "aliases": [],
+      "pinyin": "bian cheng yu yan",
+      "triggers": [
+        "bianchengyuyan",
+        "bcyy",
+        "biancyy",
+        "bianchengyy"
+      ]
+    },
+    {
+      "term": "程序分析",
+      "english": "Program Analysis",
+      "aliases": [],
+      "pinyin": "cheng xu fen xi",
+      "triggers": [
+        "chengxufenxi",
+        "cxfx",
+        "chengxfx",
+        "chengxufx"
+      ]
+    },
+    {
+      "term": "软件测试",
+      "english": "Software Testing",
+      "aliases": [],
+      "pinyin": "ruan jian ce shi",
+      "triggers": [
+        "ruanjianceshi",
+        "rjcs",
+        "ruanjcs",
+        "ruanjiancs"
+      ]
+    },
+    {
+      "term": "模块化",
+      "english": "modularity",
+      "aliases": [],
+      "pinyin": "mo kuai hua",
+      "triggers": [
+        "mokuaihua",
+        "mkh",
+        "mokh",
+        "mokuaih"
+      ]
+    },
+    {
+      "term": "面向对象编程",
+      "english": "object-oriented programming",
+      "aliases": [],
+      "pinyin": "mian xiang dui xiang bian cheng",
+      "triggers": [
+        "mxdxbc",
+        "mianxdxbc",
+        "mianxiangdxbc"
+      ]
+    },
+    {
+      "term": "组件",
+      "english": "component",
+      "aliases": [],
+      "pinyin": "zu jian",
+      "triggers": [
+        "zujian",
+        "zj",
+        "zuj"
+      ]
+    },
+    {
+      "term": "接口",
+      "english": "interface",
+      "aliases": [],
+      "pinyin": "jie kou",
+      "triggers": [
+        "jiekou",
+        "jk",
+        "jiek"
+      ]
+    },
+    {
+      "term": "类",
+      "english": "class",
+      "aliases": [],
+      "pinyin": "lei",
+      "triggers": [
+        "lei"
+      ]
+    },
+    {
+      "term": "对象",
+      "english": "object",
+      "aliases": [],
+      "pinyin": "dui xiang",
+      "triggers": [
+        "duixiang",
+        "dx",
+        "duix"
+      ]
+    },
+    {
+      "term": "继承",
+      "english": "inheritance",
+      "aliases": [],
+      "pinyin": "ji cheng",
+      "triggers": [
+        "jicheng",
+        "jc",
+        "jic"
+      ]
+    },
+    {
+      "term": "封装",
+      "english": "encapsulation",
+      "aliases": [],
+      "pinyin": "feng zhuang",
+      "triggers": [
+        "fengzhuang",
+        "fz",
+        "fengz"
+      ]
+    },
+    {
+      "term": "多态",
+      "english": "polymorphism",
+      "aliases": [],
+      "pinyin": "duo tai",
+      "triggers": [
+        "duotai",
+        "dt",
+        "duot"
+      ]
+    },
+    {
+      "term": "抽象",
+      "english": "abstraction",
+      "aliases": [],
+      "pinyin": "chou xiang",
+      "triggers": [
+        "chouxiang",
+        "cx",
+        "choux"
+      ]
+    },
+    {
+      "term": "MVC模式",
+      "english": "MVC pattern",
+      "aliases": [],
+      "pinyin": "mvc mo shi",
+      "triggers": [
+        "mvcmoshi",
+        "mvcms",
+        "mvcmos",
+        "mvc"
+      ]
+    },
+    {
+      "term": "单元测试",
+      "english": "unit testing",
+      "aliases": [],
+      "pinyin": "dan yuan ce shi",
+      "triggers": [
+        "danyuanceshi",
+        "dycs",
+        "danycs",
+        "danyuancs"
+      ]
+    },
+    {
+      "term": "集成测试",
+      "english": "integration testing",
+      "aliases": [],
+      "pinyin": "ji cheng ce shi",
+      "triggers": [
+        "jichengceshi",
+        "jccs",
+        "jiccs",
+        "jichengcs"
+      ]
+    },
+    {
+      "term": "系统测试",
+      "english": "system testing",
+      "aliases": [],
+      "pinyin": "xi tong ce shi",
+      "triggers": [
+        "xitongceshi",
+        "xtcs",
+        "xitcs",
+        "xitongcs"
+      ]
+    },
+    {
+      "term": "回归测试",
+      "english": "regression testing",
+      "aliases": [],
+      "pinyin": "hui gui ce shi",
+      "triggers": [
+        "huiguiceshi",
+        "hgcs",
+        "huigcs",
+        "huiguics"
+      ]
+    },
+    {
+      "term": "白盒测试",
+      "english": "white-box testing",
+      "aliases": [],
+      "pinyin": "bai he ce shi",
+      "triggers": [
+        "baiheceshi",
+        "bhcs",
+        "baihcs",
+        "baihecs"
+      ]
+    },
+    {
+      "term": "黑盒测试",
+      "english": "black-box testing",
+      "aliases": [],
+      "pinyin": "hei he ce shi",
+      "triggers": [
+        "heiheceshi",
+        "hhcs",
+        "heihcs",
+        "heihecs"
+      ]
+    },
+    {
+      "term": "灰盒测试",
+      "english": "gray-box testing",
+      "aliases": [],
+      "pinyin": "hui he ce shi",
+      "triggers": [
+        "huiheceshi",
+        "hhcs",
+        "huihcs",
+        "huihecs"
+      ]
+    },
+    {
+      "term": "代码审查",
+      "english": "code review",
+      "aliases": [],
+      "pinyin": "dai ma shen zha",
+      "triggers": [
+        "daimashenzha",
+        "dmsz",
+        "daimsz",
+        "daimasz"
+      ]
+    },
+    {
+      "term": "静态分析",
+      "english": "static analysis",
+      "aliases": [],
+      "pinyin": "jing tai fen xi",
+      "triggers": [
+        "jingtaifenxi",
+        "jtfx",
+        "jingtfx",
+        "jingtaifx"
+      ]
+    },
+    {
+      "term": "动态分析",
+      "english": "dynamic analysis",
+      "aliases": [],
+      "pinyin": "dong tai fen xi",
+      "triggers": [
+        "dongtaifenxi",
+        "dtfx",
+        "dongtfx",
+        "dongtaifx"
+      ]
+    },
+    {
+      "term": "重构",
+      "english": "refactoring",
+      "aliases": [],
+      "pinyin": "zhong gou",
+      "triggers": [
+        "zhonggou",
+        "zg",
+        "zhongg"
+      ]
+    },
+    {
+      "term": "持续集成",
+      "english": "continuous integration",
+      "aliases": [],
+      "pinyin": "chi xu ji cheng",
+      "triggers": [
+        "chixujicheng",
+        "cxjc",
+        "chixjc",
+        "chixujc"
+      ]
+    },
+    {
+      "term": "敏捷开发",
+      "english": "agile development",
+      "aliases": [],
+      "pinyin": "min jie kai fa",
+      "triggers": [
+        "minjiekaifa",
+        "mjkf",
+        "minjkf",
+        "minjiekf"
+      ]
+    },
+    {
+      "term": "持续交付",
+      "english": "continuous delivery",
+      "aliases": [],
+      "pinyin": "chi xu jiao fu",
+      "triggers": [
+        "chixujiaofu",
+        "cxjf",
+        "chixjf",
+        "chixujf"
+      ]
+    },
+    {
+      "term": "持续部署",
+      "english": "continuous deployment",
+      "aliases": [],
+      "pinyin": "chi xu bu shu",
+      "triggers": [
+        "chixubushu",
+        "cxbs",
+        "chixbs",
+        "chixubs"
+      ]
+    },
+    {
+      "term": "代码覆盖率",
+      "english": "code coverage",
+      "aliases": [],
+      "pinyin": "dai ma fu gai lv",
+      "triggers": [
+        "daimafugailv",
+        "dmfgl",
+        "daimfgl",
+        "daimafgl"
+      ]
+    },
+    {
+      "term": "模糊测试",
+      "english": "fuzz testing",
+      "aliases": [],
+      "pinyin": "mo hu ce shi",
+      "triggers": [
+        "mohuceshi",
+        "mhcs",
+        "mohcs",
+        "mohucs"
+      ]
+    },
+    {
+      "term": "性能测试",
+      "english": "performance testing",
+      "aliases": [],
+      "pinyin": "xing neng ce shi",
+      "triggers": [
+        "xingnengceshi",
+        "xncs",
+        "xingncs",
+        "xingnengcs"
+      ]
+    },
+    {
+      "term": "安全性测试",
+      "english": "security testing",
+      "aliases": [
+        "安全测试"
+      ],
+      "pinyin": "an quan xing ce shi",
+      "triggers": [
+        "anquanxingceshi",
+        "aqxcs",
+        "anqxcs",
+        "anquanxcs"
+      ]
+    },
+    {
+      "term": "混沌工程",
+      "english": "chaos engineering",
+      "aliases": [],
+      "pinyin": "hun dun gong cheng",
+      "triggers": [
+        "hundungongcheng",
+        "hdgc",
+        "hundgc",
+        "hundungc"
+      ]
+    },
+    {
+      "term": "图灵机",
+      "english": "Turing machine",
+      "aliases": [],
+      "pinyin": "tu ling ji",
+      "triggers": [
+        "tulingji",
+        "tlj",
+        "tulj",
+        "tulingj"
+      ]
+    },
+    {
+      "term": "递归函数",
+      "english": "recursive function",
+      "aliases": [],
+      "pinyin": "di gui han shu",
+      "triggers": [
+        "diguihanshu",
+        "dghs",
+        "dighs",
+        "diguihs"
+      ]
+    },
+    {
+      "term": "计算复杂性",
+      "english": "computational complexity",
+      "aliases": [],
+      "pinyin": "ji suan fu za xing",
+      "triggers": [
+        "jisuanfuzaxing",
+        "jsfzx",
+        "jisfzx",
+        "jisuanfzx"
+      ]
+    },
+    {
+      "term": "算法",
+      "english": "algorithm",
+      "aliases": [],
+      "pinyin": "suan fa",
+      "triggers": [
+        "suanfa",
+        "sf",
+        "suanf"
+      ]
+    },
+    {
+      "term": "排序算法",
+      "english": "sorting algorithm",
+      "aliases": [],
+      "pinyin": "pai xu suan fa",
+      "triggers": [
+        "paixusuanfa",
+        "pxsf",
+        "paixsf",
+        "paixusf"
+      ]
+    },
+    {
+      "term": "查找算法",
+      "english": "searching algorithm",
+      "aliases": [],
+      "pinyin": "cha zhao suan fa",
+      "triggers": [
+        "chazhaosuanfa",
+        "czsf",
+        "chazsf",
+        "chazhaosf"
+      ]
+    },
+    {
+      "term": "分治法",
+      "english": "divide and conquer",
+      "aliases": [],
+      "pinyin": "fen zhi fa",
+      "triggers": [
+        "fenzhifa",
+        "fzf",
+        "fenzf",
+        "fenzhif"
+      ]
+    },
+    {
+      "term": "动态规划",
+      "english": "dynamic programming",
+      "aliases": [],
+      "pinyin": "dong tai gui hua",
+      "triggers": [
+        "dongtaiguihua",
+        "dtgh",
+        "dongtgh",
+        "dongtaigh"
+      ]
+    },
+    {
+      "term": "贪心算法",
+      "english": "greedy algorithm",
+      "aliases": [],
+      "pinyin": "tan xin suan fa",
+      "triggers": [
+        "tanxinsuanfa",
+        "txsf",
+        "tanxsf",
+        "tanxinsf"
+      ]
+    },
+    {
+      "term": "回溯法",
+      "english": "backtracking",
+      "aliases": [],
+      "pinyin": "hui su fa",
+      "triggers": [
+        "huisufa",
+        "hsf",
+        "huisf",
+        "huisuf"
+      ]
+    },
+    {
+      "term": "分支限界法",
+      "english": "branch and bound",
+      "aliases": [],
+      "pinyin": "fen zhi xian jie fa",
+      "triggers": [
+        "fenzhixianjiefa",
+        "fzxjf",
+        "fenzxjf",
+        "fenzhixjf"
+      ]
+    },
+    {
+      "term": "深度优先搜索",
+      "english": "depth-first search",
+      "aliases": [],
+      "pinyin": "shen du you xian sou suo",
+      "triggers": [
+        "shenduyouxiansousuo",
+        "sdyxss",
+        "shendyxss",
+        "shenduyxss"
+      ]
+    },
+    {
+      "term": "广度优先搜索",
+      "english": "breadth-first search",
+      "aliases": [],
+      "pinyin": "guang du you xian sou suo",
+      "triggers": [
+        "guangduyouxiansousuo",
+        "gdyxss",
+        "guangdyxss",
+        "guangduyxss"
+      ]
+    },
+    {
+      "term": "A*算法",
+      "english": "A* algorithm",
+      "aliases": [
+        "A星算法"
+      ],
+      "pinyin": "a xing suan fa",
+      "triggers": [
+        "axingsuanfa",
+        "axsf",
+        "axingsf",
+        "axingsuanf",
+        "axing",
+        "asuanfa"
+      ]
+    },
+    {
+      "term": "Dijkstra算法",
+      "english": "Dijkstra's algorithm",
+      "aliases": [],
+      "pinyin": "dijkstra suan fa",
+      "triggers": [
+        "dijkstrasuanfa",
+        "dijkstrasf",
+        "dijkstrasuanf",
+        "dijkstra"
+      ]
+    },
+    {
+      "term": "贪心选择性质",
+      "english": "Greedy Choice Property",
+      "aliases": [],
+      "pinyin": "tan xin xuan ze xing zhi",
+      "triggers": [
+        "tanxinxuanzexingzhi",
+        "txxzxz",
+        "tanxxzxz",
+        "tanxinxzxz"
+      ]
+    },
+    {
+      "term": "最优子结构",
+      "english": "Optimal Substructure",
+      "aliases": [],
+      "pinyin": "zui you zi jie gou",
+      "triggers": [
+        "zuiyouzijiegou",
+        "zyzjg",
+        "zuiyzjg",
+        "zuiyouzjg"
+      ]
+    },
+    {
+      "term": "图的遍历",
+      "english": "graph traversal",
+      "aliases": [],
+      "pinyin": "tu de bian li",
+      "triggers": [
+        "tudebianli",
+        "tdbl",
+        "tudbl",
+        "tudebl"
+      ]
+    },
+    {
+      "term": "拓扑排序",
+      "english": "topological sort",
+      "aliases": [],
+      "pinyin": "tuo pu pai xu",
+      "triggers": [
+        "tuopupaixu",
+        "tppx",
+        "tuoppx",
+        "tuopupx"
+      ]
+    },
+    {
+      "term": "最小生成树",
+      "english": "minimum spanning tree",
+      "aliases": [],
+      "pinyin": "zui xiao sheng cheng shu",
+      "triggers": [
+        "zuixiaoshengchengshu",
+        "zxscs",
+        "zuixscs",
+        "zuixiaoscs"
+      ]
+    },
+    {
+      "term": "哈夫曼编码",
+      "english": "Huffman coding",
+      "aliases": [],
+      "pinyin": "ha fu man bian ma",
+      "triggers": [
+        "hafumanbianma",
+        "hfmbm",
+        "hafmbm",
+        "hafumbm"
+      ]
+    },
+    {
+      "term": "哈希表",
+      "english": "hash table",
+      "aliases": [],
+      "pinyin": "ha xi biao",
+      "triggers": [
+        "haxibiao",
+        "hxb",
+        "haxb",
+        "haxib"
+      ]
+    },
+    {
+      "term": "散列函数",
+      "english": "hash function",
+      "aliases": [],
+      "pinyin": "san lie han shu",
+      "triggers": [
+        "sanliehanshu",
+        "slhs",
+        "sanlhs",
+        "sanliehs"
+      ]
+    },
+    {
+      "term": "红黑树",
+      "english": "red-black tree",
+      "aliases": [],
+      "pinyin": "hong hei shu",
+      "triggers": [
+        "hongheishu",
+        "hhs",
+        "honghs",
+        "hongheis"
+      ]
+    },
+    {
+      "term": "AVL树",
+      "english": "AVL tree",
+      "aliases": [],
+      "pinyin": "avl shu",
+      "triggers": [
+        "avlshu",
+        "avls",
+        "avl"
+      ]
+    },
+    {
+      "term": "B树",
+      "english": "B-tree",
+      "aliases": [],
+      "pinyin": "b shu",
+      "triggers": [
+        "bshu",
+        "bs",
+        "btree"
+      ]
+    },
+    {
+      "term": "二叉搜索树",
+      "english": "binary search tree",
+      "aliases": [],
+      "pinyin": "er cha sou suo shu",
+      "triggers": [
+        "erchasousuoshu",
+        "ecsss",
+        "ercsss",
+        "erchasss"
+      ]
+    },
+    {
+      "term": "堆排序",
+      "english": "heap sort",
+      "aliases": [],
+      "pinyin": "dui pai xu",
+      "triggers": [
+        "duipaixu",
+        "dpx",
+        "duipx",
+        "duipaix"
+      ]
+    },
+    {
+      "term": "快速排序",
+      "english": "quick sort",
+      "aliases": [],
+      "pinyin": "kuai su pai xu",
+      "triggers": [
+        "kuaisupaixu",
+        "kspx",
+        "kuaispx",
+        "kuaisupx"
+      ]
+    },
+    {
+      "term": "归并排序",
+      "english": "merge sort",
+      "aliases": [],
+      "pinyin": "gui bing pai xu",
+      "triggers": [
+        "guibingpaixu",
+        "gbpx",
+        "guibpx",
+        "guibingpx"
+      ]
+    },
+    {
+      "term": "冒泡排序",
+      "english": "bubble sort",
+      "aliases": [],
+      "pinyin": "mao pao pai xu",
+      "triggers": [
+        "maopaopaixu",
+        "mppx",
+        "maoppx",
+        "maopaopx"
+      ]
+    },
+    {
+      "term": "插入排序",
+      "english": "insertion sort",
+      "aliases": [],
+      "pinyin": "cha ru pai xu",
+      "triggers": [
+        "charupaixu",
+        "crpx",
+        "charpx",
+        "charupx"
+      ]
+    },
+    {
+      "term": "选择排序",
+      "english": "selection sort",
+      "aliases": [],
+      "pinyin": "xuan ze pai xu",
+      "triggers": [
+        "xuanzepaixu",
+        "xzpx",
+        "xuanzpx",
+        "xuanzepx"
+      ]
+    },
+    {
+      "term": "排序网络",
+      "english": "sorting network",
+      "aliases": [],
+      "pinyin": "pai xu wang luo",
+      "triggers": [
+        "paixuwangluo",
+        "pxwl",
+        "paixwl",
+        "paixuwl"
+      ]
+    },
+    {
+      "term": "RSA加密算法",
+      "english": "RSA encryption",
+      "aliases": [],
+      "pinyin": "rsa jia mi suan fa",
+      "triggers": [
+        "rsajiamisuanfa",
+        "rsajmsf",
+        "rsajiamsf",
+        "rsajiamisf",
+        "rsa"
+      ]
+    },
+    {
+      "term": "椭圆曲线密码学",
+      "english": "elliptic curve cryptography",
+      "aliases": [],
+      "pinyin": "tuo yuan qu xian mi ma xue",
+      "triggers": [
+        "tuoyuanquxianmimaxue",
+        "tyqxmmx",
+        "tuoyqxmmx",
+        "tuoyuanqxmmx"
+      ]
+    },
+    {
+      "term": "量子计算",
+      "english": "quantum computing",
+      "aliases": [],
+      "pinyin": "liang zi ji suan",
+      "triggers": [
+        "liangzijisuan",
+        "lzjs",
+        "liangzjs",
+        "liangzijs"
+      ]
+    },
+    {
+      "term": "量子算法",
+      "english": "quantum algorithm",
+      "aliases": [],
+      "pinyin": "liang zi suan fa",
+      "triggers": [
+        "liangzisuanfa",
+        "lzsf",
+        "liangzsf",
+        "liangzisf"
+      ]
+    },
+    {
+      "term": "量子门",
+      "english": "quantum gate",
+      "aliases": [],
+      "pinyin": "liang zi men",
+      "triggers": [
+        "liangzimen",
+        "lzm",
+        "liangzm",
+        "liangzim"
+      ]
+    },
+    {
+      "term": "量子比特",
+      "english": "qubit",
+      "aliases": [],
+      "pinyin": "liang zi bi te",
+      "triggers": [
+        "liangzibite",
+        "lzbt",
+        "liangzbt",
+        "liangzibt"
+      ]
+    },
+    {
+      "term": "大语言模型",
+      "english": "Large Language Model",
+      "aliases": [
+        "LLM"
+      ],
+      "pinyin": "da yu yan mo xing",
+      "triggers": [
+        "dayuyanmoxing",
+        "dyymx",
+        "dayymx",
+        "dayuymx",
+        "llm"
+      ]
+    },
+    {
+      "term": "生成式人工智能",
+      "english": "Generative Artificial Intelligence",
+      "aliases": [
+        "生成式AI"
+      ],
+      "pinyin": "sheng cheng shi ren gong zhi neng",
+      "triggers": [
+        "scsrgzn",
+        "shengcsrgzn",
+        "shengchengsrgzn"
+      ]
+    },
+    {
+      "term": "基础模型",
+      "english": "Foundation Model",
+      "aliases": [],
+      "pinyin": "ji chu mo xing",
+      "triggers": [
+        "jichumoxing",
+        "jcmx",
+        "jicmx",
+        "jichumx"
+      ]
+    },
+    {
+      "term": "提示工程",
+      "english": "Prompt Engineering",
+      "aliases": [],
+      "pinyin": "ti shi gong cheng",
+      "triggers": [
+        "tishigongcheng",
+        "tsgc",
+        "tisgc",
+        "tishigc"
+      ]
+    },
+    {
+      "term": "检索增强生成",
+      "english": "Retrieval-Augmented Generation",
+      "aliases": [
+        "RAG"
+      ],
+      "pinyin": "jian suo zeng qiang sheng cheng",
+      "triggers": [
+        "jszqsc",
+        "jianszqsc",
+        "jiansuozqsc",
+        "rag"
+      ]
+    },
+    {
+      "term": "向量数据库",
+      "english": "Vector Database",
+      "aliases": [],
+      "pinyin": "xiang liang shu ju ku",
+      "triggers": [
+        "xiangliangshujuku",
+        "xlsjk",
+        "xianglsjk",
+        "xiangliangsjk"
+      ]
+    },
+    {
+      "term": "语义搜索",
+      "english": "Semantic Search",
+      "aliases": [],
+      "pinyin": "yu yi sou suo",
+      "triggers": [
+        "yuyisousuo",
+        "yyss",
+        "yuyss",
+        "yuyiss"
+      ]
+    },
+    {
+      "term": "扩散模型",
+      "english": "Diffusion Model",
+      "aliases": [],
+      "pinyin": "kuo san mo xing",
+      "triggers": [
+        "kuosanmoxing",
+        "ksmx",
+        "kuosmx",
+        "kuosanmx"
+      ]
+    },
+    {
+      "term": "多模态大模型",
+      "english": "Multimodal Large Language Model",
+      "aliases": [
+        "MLLM"
+      ],
+      "pinyin": "duo mo tai da mo xing",
+      "triggers": [
+        "duomotaidamoxing",
+        "dmtdmx",
+        "duomtdmx",
+        "duomotdmx"
+      ]
+    },
+    {
+      "term": "人工智能对齐",
+      "english": "AI Alignment",
+      "aliases": [
+        "对齐"
+      ],
+      "pinyin": "ren gong zhi neng dui qi",
+      "triggers": [
+        "rengongzhinengduiqi",
+        "rgzndq",
+        "rengzndq",
+        "rengongzndq"
+      ]
+    },
+    {
+      "term": "大模型幻觉",
+      "english": "LLM Hallucination",
+      "aliases": [
+        "幻觉"
+      ],
+      "pinyin": "da mo xing huan jue",
+      "triggers": [
+        "damoxinghuanjue",
+        "dmxhj",
+        "damxhj",
+        "damoxhj"
+      ]
+    },
+    {
+      "term": "智能体",
+      "english": "AI Agent",
+      "aliases": [
+        "Agent"
+      ],
+      "pinyin": "zhi neng ti",
+      "triggers": [
+        "zhinengti",
+        "znt",
+        "zhint",
+        "zhinengt"
+      ]
+    },
+    {
+      "term": "思维链",
+      "english": "Chain of Thought",
+      "aliases": [
+        "CoT"
+      ],
+      "pinyin": "si wei lian",
+      "triggers": [
+        "siweilian",
+        "swl",
+        "siwl",
+        "siweil"
+      ]
+    },
+    {
+      "term": "混合专家模型",
+      "english": "Mixture of Experts",
+      "aliases": [
+        "MoE"
+      ],
+      "pinyin": "hun he zhuan jia mo xing",
+      "triggers": [
+        "hunhezhuanjiamoxing",
+        "hhzjmx",
+        "hunhzjmx",
+        "hunhezjmx",
+        "moe"
+      ]
+    },
+    {
+      "term": "低秩适应",
+      "english": "Low-Rank Adaptation",
+      "aliases": [
+        "LoRA",
+        "低秩适配"
+      ],
+      "pinyin": "di zhi shi ying",
+      "triggers": [
+        "dizhishiying",
+        "dzsy",
+        "dizsy",
+        "dizhisy",
+        "lora"
+      ]
+    },
+    {
+      "term": "参数高效微调",
+      "english": "Parameter-Efficient Fine-Tuning",
+      "aliases": [
+        "PEFT"
+      ],
+      "pinyin": "can shu gao xiao wei tiao",
+      "triggers": [
+        "canshugaoxiaoweitiao",
+        "csgxwt",
+        "cansgxwt",
+        "canshugxwt",
+        "peft"
+      ]
+    },
+    {
+      "term": "上下文工程",
+      "english": "Context Engineering",
+      "aliases": [],
+      "pinyin": "shang xia wen gong cheng",
+      "triggers": [
+        "shangxiawengongcheng",
+        "sxwgc",
+        "shangxwgc",
+        "shangxiawgc"
+      ]
+    },
+    {
+      "term": "具身智能",
+      "english": "Embodied Intelligence",
+      "aliases": [
+        "具身AI"
+      ],
+      "pinyin": "ju shen zhi neng",
+      "triggers": [
+        "jushenzhineng",
+        "jszn",
+        "juszn",
+        "jushenzn"
+      ]
+    },
+    {
+      "term": "虚拟专用网",
+      "english": "Virtual Private Network",
+      "aliases": [
+        "VPN"
+      ],
+      "pinyin": "xu ni zhuan yong wang",
+      "triggers": [
+        "xunizhuanyongwang",
+        "xnzyw",
+        "xunzyw",
+        "xunizyw",
+        "vpn"
+      ]
+    }
+  ]
+}

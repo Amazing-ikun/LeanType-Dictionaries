@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "dictionaries": [
+    {
+      "id": "cs",
+      "name": "计算机科学",
+      "versionCode": 20261205,
+      "versionName": "2026.12",
+      "updatedAt": "2026-12-05",
+      "termCount": 252,
+      "downloadUrl": "https://raw.githubusercontent.com/Amazing-ikun/LeanType-Dictionaries/main/cs/2026.12/cs.json",
+      "fallbackDownloadUrl": "https://cdn.jsdelivr.net/gh/Amazing-ikun/LeanType-Dictionaries@main/cs/2026.12/cs.json",
+      "sha256": "c45c845df077fc1b1c6950460baefde4535ec1b34103c35bd8c525988c50879e",
+      "minAppVersion": "4.4.0"
+    }
+  ]
+}
